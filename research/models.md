@@ -1,3 +1,10 @@
+---
+last_updated: 2026-12-06
+evidence_as_of: 2026-10-27
+models: "Nano Banana Pro (gemini-3-pro-image); Nano Banana 2.1 (gemini-nano-banana-2.1); Higgsfield Soul 2.0 / Soul Cinema; Higgsfield Cinema Studio 4.0; Grok Imagine Image 2.0"
+status: reviewed
+---
+
 # Image models for mockups and brand visuals
 
 As of 2026-10-27. Claims carry a source URL. `[unverified]` means only a third-party or marketing source backs the claim, or sources conflict. Re-check prices and limits before quoting them.

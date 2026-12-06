@@ -1,3 +1,10 @@
+---
+last_updated: 2026-12-06
+evidence_as_of: 2026-11-16
+models: "Nano Banana Pro; Nano Banana 2.1; Higgsfield Soul / Cinema Studio"
+status: reviewed
+---
+
 # Iteration and QA
 
 ## One variable per pass

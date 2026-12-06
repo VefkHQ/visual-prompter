@@ -28,6 +28,27 @@ examples such as `Acme`.
 2. Add at least one template under `prompts/<new-model-id>/`.
 3. Add a short research note with sources to `research/models.md`.
 
+## Adding research
+
+Research is how templates get better. Open questions are listed as
+[`research` issues](https://github.com/Bycorekci/visual-prompter/labels/research).
+
+1. Copy [`research/TEMPLATE.md`](research/TEMPLATE.md) to `research/<topic>.md` (lower-case, hyphens).
+2. Fill the header: `last_updated`, `evidence_as_of` (the date you ran the tests), and the exact model
+   name and version or API id. Results without a model version can't be compared later.
+3. Write one question, the setup, every test prompt exactly as sent, results, a conclusion and sources.
+   Compare like with like: same prompt and same seed (if the model has one), changing one thing at a time.
+   Judge at least 4 images per prompt.
+4. Add one line to [`research/CHANGELOG.md`](research/CHANGELOG.md) and a link in `research/README.md`.
+5. If a finding changes an existing file, update it and its `last_updated` date instead of adding a new file.
+   Mark superseded findings `status: outdated` rather than deleting them.
+
+Rules:
+
+- Images are optional. Only images you generated yourself, in `research/img/<topic>/`, small (see the template).
+- No copyrighted reference images, real brand logos, client work, identifiable people or personal data.
+- Cite official docs and changelogs first; mark third-party claims as such.
+
 ## Code
 
 - TypeScript, no runtime dependencies. Keep it that way unless there is a strong reason.

@@ -1,3 +1,10 @@
+---
+last_updated: 2026-12-06
+evidence_as_of: 2026-11-16
+models: "Nano Banana Pro; Nano Banana 2 / 2.1"
+status: reviewed
+---
+
 # JSON vs prose for Nano Banana
 
 Applies to Nano Banana Pro and Nano Banana 2 / 2.1. Figures below are as reported by the cited sources and were not re-measured here.
