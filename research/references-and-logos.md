@@ -1,3 +1,10 @@
+---
+last_updated: 2026-12-06
+evidence_as_of: 2026-11-16
+models: "Nano Banana Pro; Nano Banana 2.1; Grok Imagine Image 2.0"
+status: reviewed
+---
+
 # References and logos
 
 How to feed reference images to Nano Banana and other models, and how to keep logos exact. Sources are in [models.md](models.md) (A4, A6, C2) unless noted. Where a point comes from a third-party guide, treat it as practical advice, not a vendor guarantee.

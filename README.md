@@ -93,14 +93,25 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full checklist.
 
 ## Research
 
-Start with [`research/README.md`](research/README.md). Model facts are dated; check them against the vendor's
-docs before you rely on prices or limits.
+Start with [`research/README.md`](research/README.md). Every research file shows when it was last updated and
+which model versions it covers. Model facts change fast; check them against the vendor's docs before you rely on
+prices or limits.
+
+### Research log
+
+What changed recently is in [`research/CHANGELOG.md`](research/CHANGELOG.md). Open research questions are
+[`research` issues](https://github.com/Bycorekci/visual-prompter/labels/research): pick one, test it, and add
+your findings with [`research/TEMPLATE.md`](research/TEMPLATE.md).
 
 ## Contributing
 
 Issues labelled [`good first issue`](https://github.com/Bycorekci/visual-prompter/labels/good%20first%20issue)
 and [`help wanted`](https://github.com/Bycorekci/visual-prompter/labels/help%20wanted) are a good place to start.
 New models, new templates, tests and docs are all welcome.
+
+## Maintainers
+
+How new research from the studio is shared: [docs/maintainer-research-sync.md](docs/maintainer-research-sync.md).
 
 ## License
 
