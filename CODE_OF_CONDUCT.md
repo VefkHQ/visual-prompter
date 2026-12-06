@@ -25,7 +25,7 @@ or sexual identity and orientation.
 ## Enforcement
 
 Report problems privately to the maintainers through
-[GitHub's private vulnerability / report feature](https://github.com/Bycorekci/visual-prompter/security) or by
+[GitHub's private vulnerability / report feature](https://github.com/VefkHQ/visual-prompter/security) or by
 opening an issue asking a maintainer to contact you. Maintainers will review every report and may remove
 content or ban contributors who break this code.
 

@@ -34,7 +34,7 @@ It started as a design studio's internal research on brand mockups and is now op
 Requires Node.js 22 or newer.
 
 ```bash
-git clone https://github.com/Bycorekci/visual-prompter.git
+git clone https://github.com/VefkHQ/visual-prompter.git
 cd visual-prompter
 npm install
 npm run build
@@ -100,13 +100,13 @@ prices or limits.
 ### Research log
 
 What changed recently is in [`research/CHANGELOG.md`](research/CHANGELOG.md). Open research questions are
-[`research` issues](https://github.com/Bycorekci/visual-prompter/labels/research): pick one, test it, and add
+[`research` issues](https://github.com/VefkHQ/visual-prompter/labels/research): pick one, test it, and add
 your findings with [`research/TEMPLATE.md`](research/TEMPLATE.md).
 
 ## Contributing
 
-Issues labelled [`good first issue`](https://github.com/Bycorekci/visual-prompter/labels/good%20first%20issue)
-and [`help wanted`](https://github.com/Bycorekci/visual-prompter/labels/help%20wanted) are a good place to start.
+Issues labelled [`good first issue`](https://github.com/VefkHQ/visual-prompter/labels/good%20first%20issue)
+and [`help wanted`](https://github.com/VefkHQ/visual-prompter/labels/help%20wanted) are a good place to start.
 New models, new templates, tests and docs are all welcome.
 
 ## Contributors
