@@ -1,3 +1,6 @@
+import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { run } from "../src/cli.ts";
 import { MODELS } from "../src/models.ts";
@@ -85,6 +88,24 @@ describe("cli", () => {
     const r = capture(["render", "nano-banana-pro/edit-one-change", "--var", "element=wall", "--var", "new=plaster", "--json"]);
     const parsed = JSON.parse(r.out);
     expect(parsed.text).toContain("change only the wall to plaster");
+  });
+
+  it("validate reports every invalid template and exits 1", () => {
+    const dir = mkdtempSync(join(tmpdir(), "vp-"));
+    mkdirSync(join(dir, "grok-imagine"));
+    writeFileSync(join(dir, "grok-imagine", "broken.json"), "{ not json");
+    writeFileSync(join(dir, "grok-imagine", "wrong.json"), JSON.stringify({ id: "grok-imagine/other", model: "grok-imagine", title: "T", description: "D", format: "prose", variables: {}, template: "{{x}}" }));
+    const r = capture(["validate", "--dir", dir]);
+    expect(r.code).toBe(1);
+    expect(r.err).toMatch(/grok-imagine\/broken/);
+    expect(r.err).toMatch(/grok-imagine\/wrong/);
+    expect(r.out).toMatch(/0 valid, 2 invalid/);
+  });
+
+  it("validate passes on bundled templates", () => {
+    const r = capture(["validate"]);
+    expect(r.code).toBe(0);
+    expect(r.out).toMatch(/0 invalid/);
   });
 
   it("returns 1 for an unknown command", () => {
