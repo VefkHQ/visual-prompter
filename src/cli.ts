@@ -4,7 +4,7 @@ import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { MODELS } from "./models.ts";
 import { render } from "./render.ts";
-import { DEFAULT_PROMPTS_DIR, TemplateError, findTemplate, loadTemplates } from "./template.ts";
+import { DEFAULT_PROMPTS_DIR, TemplateError, checkTemplates, findTemplate, loadTemplates } from "./template.ts";
 
 const HELP = `visual-prompter — prompts for image and video models from templates
 
@@ -68,9 +68,13 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
       return 0;
     }
     case "validate": {
-      const templates = loadTemplates(dir);
-      out(`${templates.length} templates OK`);
-      return 0;
+      const { templates, problems } = checkTemplates(dir);
+      for (const p of problems) {
+        err(`✗ ${p.id}`);
+        for (const e of p.errors) err(`    ${e}`);
+      }
+      out(`${templates.length} valid, ${problems.length} invalid`);
+      return problems.length ? 1 : 0;
     }
     case "show": {
       if (!id) throw new TemplateError("show needs a template id");

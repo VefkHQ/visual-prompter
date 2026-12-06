@@ -92,20 +92,38 @@ function listJsonFiles(dir: string): string[] {
 
 export class TemplateError extends Error {}
 
-/** Loads and validates every template under `dir`. Throws on the first invalid file. */
-export function loadTemplates(dir: string = DEFAULT_PROMPTS_DIR): Template[] {
-  return listJsonFiles(dir).map((file) => {
-    const expectedId = relative(dir, file).split(sep).join("/").replace(/\.json$/, "");
+export interface TemplateProblem {
+  id: string;
+  errors: string[];
+}
+
+/** Checks every template under `dir` and returns all problems instead of stopping at the first. */
+export function checkTemplates(dir: string = DEFAULT_PROMPTS_DIR): { templates: Template[]; problems: TemplateProblem[] } {
+  const templates: Template[] = [];
+  const problems: TemplateProblem[] = [];
+  for (const file of listJsonFiles(dir)) {
+    const id = relative(dir, file).split(sep).join("/").replace(/\.json$/, "");
     let parsed: unknown;
     try {
       parsed = JSON.parse(readFileSync(file, "utf8"));
     } catch (e) {
-      throw new TemplateError(`${expectedId}: invalid JSON (${(e as Error).message})`);
+      problems.push({ id, errors: [`invalid JSON (${(e as Error).message})`] });
+      continue;
     }
-    const errors = validateTemplate(parsed, expectedId);
-    if (errors.length) throw new TemplateError(`${expectedId}: ${errors.join("; ")}`);
-    return parsed as Template;
-  });
+    const errors = validateTemplate(parsed, id);
+    if (errors.length) problems.push({ id, errors });
+    else templates.push(parsed as Template);
+  }
+  return { templates, problems };
+}
+
+/** Loads and validates every template under `dir`. Throws if any file is invalid. */
+export function loadTemplates(dir: string = DEFAULT_PROMPTS_DIR): Template[] {
+  const { templates, problems } = checkTemplates(dir);
+  if (problems.length) {
+    throw new TemplateError(problems.map((p) => `${p.id}: ${p.errors.join("; ")}`).join("\n"));
+  }
+  return templates;
 }
 
 export function findTemplate(templates: Template[], id: string): Template {
