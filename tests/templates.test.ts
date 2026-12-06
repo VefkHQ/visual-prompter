@@ -27,6 +27,19 @@ describe("bundled templates", () => {
     expect(r.text).not.toMatch(/\{\{/);
     if (t.format === "json") expect(() => JSON.parse(r.text)).not.toThrow();
   });
+
+  const jsonTemplates = templates.filter((t) => t.format === "json");
+  it.each(jsonTemplates.map((t) => [t.id, t] as const))("%s renders cleanly with flatten: true", (_id, t) => {
+    const vars: Record<string, string> = {};
+    for (const [name, spec] of Object.entries(t.variables)) {
+      if (!spec.default) vars[name] = spec.example ?? name;
+    }
+    const r = render(t, vars, { flatten: true });
+    expect(r.text).not.toMatch(/\{\{/);
+    for (const line of r.text.split("\n")) {
+      expect(line).not.toMatch(/^[A-Z0-9 _-]+:\s*$/);
+    }
+  });
 });
 
 describe("validateTemplate", () => {
