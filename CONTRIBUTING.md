@@ -31,7 +31,7 @@ examples such as `Acme`.
 ## Adding research
 
 Research is how templates get better. Open questions are listed as
-[`research` issues](https://github.com/Bycorekci/visual-prompter/labels/research).
+[`research` issues](https://github.com/VefkHQ/visual-prompter/labels/research).
 
 1. Copy [`research/TEMPLATE.md`](research/TEMPLATE.md) to `research/<topic>.md` (lower-case, hyphens).
 2. Fill the header: `last_updated`, `evidence_as_of` (the date you ran the tests), and the exact model
