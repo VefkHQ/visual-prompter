@@ -101,7 +101,11 @@ export function countWords(text: string): number {
 export function render(t: Template, given: Record<string, string> = {}, opts: RenderOptions = {}): RenderResult {
   const warnings: string[] = [];
   for (const name of Object.keys(given)) {
-    if (!(name in t.variables)) warnings.push(`unknown variable "${name}" was ignored`);
+    if (!(name in t.variables)) {
+      warnings.push(`unknown variable "${name}" was ignored`);
+    } else if (name.startsWith("hex_") && !/^#[0-9a-f]{6}$/i.test(given[name])) {
+      warnings.push(`variable "${name}" should be a six-digit hex color in the form #RRGGBB`);
+    }
   }
   const values = resolveVariables(t, given);
   const filled = tidyBody(fill(t.template, values));

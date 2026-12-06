@@ -43,6 +43,30 @@ describe("render", () => {
     expect(r.warnings.some((w) => w.includes("colour"))).toBe(true);
   });
 
+  it("warns about supplied hex variables that are not six-digit colors without failing", () => {
+    const colorTemplate: Template = {
+      ...prose,
+      variables: {
+        ...prose.variables,
+        hex_primary: { description: "Primary color" },
+        hex_accent: { description: "Accent color" },
+        hex_background: { description: "Background color" },
+      },
+      template: "{{object}} in {{hex_primary}} with {{hex_accent}} and {{hex_background}} accents",
+    };
+    const r = render(colorTemplate, {
+      object: "mug",
+      hex_primary: "blue",
+      hex_accent: "#12aBcF",
+      hex_background: "#12345",
+    });
+
+    expect(r.text).toBe("mug in blue with #12aBcF and #12345 accents");
+    expect(r.warnings.filter((warning) => warning.includes("hex_primary"))).toHaveLength(1);
+    expect(r.warnings.filter((warning) => warning.includes("hex_background"))).toHaveLength(1);
+    expect(r.warnings.some((warning) => warning.includes("hex_accent"))).toBe(false);
+  });
+
   it("warns when prose is outside the model's word range", () => {
     const r = render(prose, { object: "mug" });
     expect(r.warnings.some((w) => /words/.test(w))).toBe(true);
