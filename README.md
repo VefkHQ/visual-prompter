@@ -109,6 +109,12 @@ Issues labelled [`good first issue`](https://github.com/Bycorekci/visual-prompte
 and [`help wanted`](https://github.com/Bycorekci/visual-prompter/labels/help%20wanted) are a good place to start.
 New models, new templates, tests and docs are all welcome.
 
+## Contributors
+
+Thanks to everyone who has helped:
+
+- [@Divyanshgupta2580](https://github.com/Divyanshgupta2580): flatten tests for every JSON template (#37)
+
 ## Maintainers
 
 How new research from the studio is shared: [docs/maintainer-research-sync.md](docs/maintainer-research-sync.md).
