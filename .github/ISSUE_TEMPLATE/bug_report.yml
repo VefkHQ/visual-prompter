@@ -1,0 +1,11 @@
+name: Bug report
+description: Something in the generator or CLI does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: Command you ran and the output }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What you expected }
+  - type: input
+    attributes: { label: Node version, placeholder: "node -v" }

@@ -1,0 +1,124 @@
+#!/usr/bin/env node
+import { readFileSync, realpathSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+import { parseArgs } from "node:util";
+import { MODELS } from "./models.ts";
+import { render } from "./render.ts";
+import { DEFAULT_PROMPTS_DIR, TemplateError, findTemplate, loadTemplates } from "./template.ts";
+
+const HELP = `visual-prompter — prompts for image and video models from templates
+
+Usage:
+  visual-prompter list [--model <id>]           List templates
+  visual-prompter models                         List supported models
+  visual-prompter show <template-id>             Show a template's variables and settings
+  visual-prompter render <template-id> [options] Fill a template and print the prompt
+  visual-prompter validate                       Check every template
+
+Render options:
+  --var key=value     Set a variable (repeatable)
+  --vars <file.json>  Read variables from a JSON object
+  --flatten           Print JSON templates as labeled prose
+  --json              Print { text, warnings, settings } as JSON
+
+Global options:
+  --dir <path>        Template folder (default: bundled prompts/)
+  -h, --help          Show this help
+`;
+
+export function parseVarFlags(flags: string[]): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const f of flags) {
+    const i = f.indexOf("=");
+    if (i <= 0) throw new TemplateError(`--var expects key=value, got "${f}"`);
+    out[f.slice(0, i).trim()] = f.slice(i + 1);
+  }
+  return out;
+}
+
+export function run(argv: string[], out: (s: string) => void = console.log, err: (s: string) => void = console.error): number {
+  const { values, positionals } = parseArgs({
+    args: argv,
+    allowPositionals: true,
+    options: {
+      var: { type: "string", multiple: true },
+      vars: { type: "string" },
+      model: { type: "string" },
+      dir: { type: "string" },
+      flatten: { type: "boolean" },
+      json: { type: "boolean" },
+      help: { type: "boolean", short: "h" },
+    },
+  });
+  const [cmd, id] = positionals;
+  if (values.help || !cmd) {
+    out(HELP);
+    return 0;
+  }
+  const dir = values.dir ?? DEFAULT_PROMPTS_DIR;
+
+  switch (cmd) {
+    case "models":
+      for (const m of MODELS) out(`${m.id.padEnd(26)} ${m.name} (${m.vendor}, ${m.defaultFormat}) — ${m.notes}`);
+      return 0;
+    case "list": {
+      const templates = loadTemplates(dir).filter((t) => !values.model || t.model === values.model);
+      for (const t of templates) out(`${t.id.padEnd(44)} ${t.title}`);
+      if (!templates.length) err("no templates found");
+      return 0;
+    }
+    case "validate": {
+      const templates = loadTemplates(dir);
+      out(`${templates.length} templates OK`);
+      return 0;
+    }
+    case "show": {
+      if (!id) throw new TemplateError("show needs a template id");
+      const t = findTemplate(loadTemplates(dir), id);
+      out(`${t.title}  [${t.id}, ${t.format}]\n${t.description}\n`);
+      out("Variables:");
+      for (const [name, v] of Object.entries(t.variables)) {
+        const flags = [v.required === false ? "optional" : "required", v.default ? `default: ${v.default}` : "", v.example ? `e.g. ${v.example}` : ""]
+          .filter(Boolean)
+          .join(", ");
+        out(`  ${name.padEnd(20)} ${v.description} (${flags})`);
+      }
+      if (t.settings && Object.keys(t.settings).length) {
+        out("\nSet in the tool's UI (not part of the prompt):");
+        for (const [k, v] of Object.entries(t.settings)) out(`  ${k}: ${v}`);
+      }
+      return 0;
+    }
+    case "render": {
+      if (!id) throw new TemplateError("render needs a template id");
+      const t = findTemplate(loadTemplates(dir), id);
+      const fromFile = values.vars ? (JSON.parse(readFileSync(values.vars, "utf8")) as Record<string, string>) : {};
+      const vars = { ...fromFile, ...parseVarFlags(values.var ?? []) };
+      const result = render(t, vars, { flatten: values.flatten });
+      if (values.json) {
+        out(JSON.stringify(result, null, 2));
+        return 0;
+      }
+      out(result.text);
+      for (const w of result.warnings) err(`warning: ${w}`);
+      if (Object.keys(result.settings).length) {
+        err(`\nSet in the UI: ${Object.entries(result.settings).map(([k, v]) => `${k}=${v}`).join(", ")}`);
+      }
+      return 0;
+    }
+    default:
+      err(`unknown command "${cmd}"\n`);
+      out(HELP);
+      return 1;
+  }
+}
+
+const isMain = !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href;
+if (isMain) {
+  try {
+    process.exitCode = run(process.argv.slice(2));
+  } catch (e) {
+    console.error(`error: ${(e as Error).message}`);
+    process.exitCode = 1;
+  }
+}

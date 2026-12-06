@@ -1,0 +1,455 @@
+{
+  "brand": "Ub***",
+  "sector": "construction logistics + shared-site equipment (hard hats, vests, workwear, containers, fleet)",
+  "status": "draft research",
+  "license": "All rights reserved. See ../README.md.",
+  "prompts": [
+    {
+      "id": "HERO-A",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "approved Cinema Studio draft (a) for mood",
+            "lock": "loose"
+          }
+        ],
+        "subject": "one red #F42A23 40ft shipping container in a row of matte charcoal containers",
+        "scene": "night container yard of a construction logistics terminal, wet asphalt foreground, thin mist",
+        "material": "corrugated painted steel with slight wear on the edges",
+        "placement": "Ub*** logo printed large on the container doors in #EDEDED, centred inside the middle 70% of the frame",
+        "camera": {
+          "shot": "wide establishing",
+          "angle": "eye level, slightly low",
+          "lens": "35mm, deep focus"
+        },
+        "lighting": "cool white floodlight from a tall mast at the upper left, soft falloff, red reflected in the wet ground",
+        "color_grade": "desaturated black #0A0A0A and concrete grey #EDEDED, red only on the hero container",
+        "composition": "archetype A, container centred low, generous dark headroom, hook inside the central 1.28:1 crop",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "container red #F42A23"
+        ]
+      }
+    },
+    {
+      "id": "HERO-B",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "approved Cinema Studio draft (b) for mood",
+            "lock": "loose"
+          }
+        ],
+        "subject": "a single glossy red #F42A23 construction hard hat",
+        "scene": "dark studio, the helmet resting on a raw black steel plate",
+        "material": "glossy ABS shell with a moulded ridge",
+        "placement": "Ub*** logo pad-printed in #EDEDED on the helmet front, following its curvature",
+        "camera": {
+          "shot": "close-up",
+          "angle": "3/4 slightly above",
+          "lens": "85mm, shallow depth of field"
+        },
+        "lighting": "large softbox at the upper left, thin rim light along the ridge from behind right",
+        "color_grade": "near-black #0A0A0A background, red only on the shell",
+        "composition": "one idea, helmet centred, calm edges, reads at 400x600",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "helmet red #F42A23"
+        ]
+      }
+    },
+    {
+      "id": "HERO-C",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "approved Cinema Studio draft (c) for mood",
+            "lock": "loose"
+          }
+        ],
+        "subject": "a red #F42A23 semi-trailer backed into an open dock door",
+        "scene": "loading dock of a construction materials warehouse at dusk, neighbouring dock doors closed in brushed steel",
+        "material": "smooth painted trailer side panel",
+        "placement": "Ub*** logo printed large along the trailer side in #EDEDED, full vehicle scale",
+        "camera": {
+          "shot": "wide",
+          "angle": "eye level, 30° to the trailer side",
+          "lens": "35mm"
+        },
+        "lighting": "warm-neutral light spilling from inside the bay, cool overcast sky behind the camera",
+        "color_grade": "desaturated steel and concrete, red only on the trailer",
+        "composition": "trailer centred low, generous headroom, wet concrete apron reflecting the trailer",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "trailer red #F42A23"
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "base_template": "NB-DIAGRAM",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a single steel U-profile bent into a clean U, the 'bend' in Ub*** as a physical object",
+        "scene": "floating above a black seamless field, CGI product render",
+        "material": "polished chrome on the outside, red #F42A23 powder coat on the inner face of the bend",
+        "placement": "no logo",
+        "camera": {
+          "shot": "medium close-up",
+          "angle": "3/4 from slightly below",
+          "lens": "70mm"
+        },
+        "lighting": "softbox from the upper left, long specular streak on the chrome, faint floor reflection",
+        "color_grade": "black #0A0A0A field, chrome greys, red only on the inner face",
+        "composition": "object centred in the upper two thirds, empty space below for the concept text",
+        "text": [],
+        "keep_unchanged": [
+          "U geometry"
+        ]
+      }
+    },
+    {
+      "id": "07A",
+      "base_template": "NB-TEXTURE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "macro of corrugated container steel painted red #F42A23",
+        "scene": "full-frame texture, ribs running vertically",
+        "material": "painted corrugated steel, fine orange-peel paint texture, a few subtle scuffs",
+        "placement": "a flat clean rectangle on one rib face left free for the graphic system overlay",
+        "camera": {
+          "shot": "macro",
+          "angle": "straight on, slight raking angle",
+          "lens": "100mm macro"
+        },
+        "lighting": "raking light from the upper left so each rib carries a soft gradient",
+        "color_grade": "red #F42A23 dominant, shadows towards #0A0A0A",
+        "composition": "edge-to-edge pattern, no horizon, no objects",
+        "text": [],
+        "keep_unchanged": [
+          "rib rhythm"
+        ]
+      }
+    },
+    {
+      "id": "07B",
+      "base_template": "NB-TEXTURE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "macro of retroreflective safety tape stitched onto black workwear canvas",
+        "scene": "full-frame textile detail",
+        "material": "heavy black cotton canvas, silver microprism tape, red #F42A23 bar-tack stitching",
+        "placement": "no logo",
+        "camera": {
+          "shot": "macro",
+          "angle": "45°",
+          "lens": "100mm macro"
+        },
+        "lighting": "small hard light from the upper left making the tape sparkle",
+        "color_grade": "black #0A0A0A and silver, red only in the stitching",
+        "composition": "tape on a diagonal, stitching sharp in the centre",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "08",
+      "base_template": "NB-MOCK-PRINT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "stationery artwork from design tool",
+            "lock": "exact"
+          }
+        ],
+        "subject": "isometric flat-lay: business cards, A4 letterhead, a delivery-note pad, a ring binder and a steel tape measure",
+        "scene": "on a brushed aluminium sheet",
+        "material": "uncoated off-white #EDEDED paper, silver foil, one red #F42A23 binder spine",
+        "placement": "logo foil-stamped in silver on the cards, printed in #0A0A0A on the letterhead",
+        "camera": {
+          "shot": "top-down",
+          "angle": "90°",
+          "lens": "50mm"
+        },
+        "lighting": "soft daylight from the upper left, crisp short shadows",
+        "color_grade": "monochrome silver and grey, red only on the binder spine",
+        "composition": "grid-aligned objects, generous gutters, nothing touching the frame edge",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "artwork from Image 2"
+        ]
+      }
+    },
+    {
+      "id": "09A",
+      "base_template": "NB-MOCK-DEVICE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a rugged phone held in a gloved hand on site",
+        "scene": "out-of-focus container yard behind, overcast",
+        "material": "black rubber case, grey work glove with a red #F42A23 cuff",
+        "placement": "screen is a flat #00FF00 key area, edge to edge, for the real shipment-tracking UI from design tool",
+        "camera": {
+          "shot": "close-up",
+          "angle": "over the shoulder",
+          "lens": "50mm, shallow depth of field"
+        },
+        "lighting": "overcast daylight from the upper left, no glare on the screen",
+        "color_grade": "desaturated greys, red only on the glove cuff",
+        "composition": "phone on the right third, screen parallel to the camera",
+        "text": [],
+        "keep_unchanged": [
+          "screen key area"
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "base_template": "NB-MOCK-OOH",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "billboard artwork from design tool",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a large backlit billboard on a construction-site hoarding beside a port access road",
+        "scene": "night, empty road, sodium-free white street lights, a tower crane silhouette behind",
+        "material": "backlit vinyl in a black steel frame",
+        "placement": "billboard face shows Image 1 exactly, flat and undistorted",
+        "camera": {
+          "shot": "wide",
+          "angle": "eye level from the road, 20° to the board",
+          "lens": "35mm"
+        },
+        "lighting": "billboard as the main light source, street lights from behind left",
+        "color_grade": "night blues pushed to neutral black #0A0A0A, red only from the artwork",
+        "composition": "billboard on the right half, road leading in from the left",
+        "text": [],
+        "keep_unchanged": [
+          "artwork from Image 1"
+        ]
+      }
+    },
+    {
+      "id": "11A",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a red #F42A23 hard hat stacked on a folded black hi-vis vest",
+        "scene": "on a pale concrete #EDEDED plinth, seamless concrete-grey backdrop",
+        "material": "glossy helmet shell, black polyester vest with silver reflective tape",
+        "placement": "logo pad-printed in #EDEDED on the helmet front; screen-printed in #EDEDED on the vest back panel",
+        "camera": {
+          "shot": "medium",
+          "angle": "3/4 slightly above",
+          "lens": "85mm"
+        },
+        "lighting": "soft key from the upper left, gentle gradient shadow to the right",
+        "color_grade": "light neutral greys, red only on the helmet",
+        "composition": "objects centred low, space above",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "helmet red #F42A23"
+        ]
+      }
+    },
+    {
+      "id": "11B",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "macro of a black canvas work jacket chest: embroidered logo and a red woven size label",
+        "scene": "jacket laid flat on dark steel",
+        "material": "heavy black cotton canvas, raised satin-stitch embroidery in #EDEDED, red #F42A23 woven label",
+        "placement": "logo embroidered on the chest, thread texture visible, following the fabric weave",
+        "camera": {
+          "shot": "macro",
+          "angle": "45°",
+          "lens": "100mm macro"
+        },
+        "lighting": "small softbox from the upper left grazing the embroidery",
+        "color_grade": "black and grey, red only on the woven label",
+        "composition": "embroidery sharp in the upper third, label lower right",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry"
+        ]
+      }
+    },
+    {
+      "id": "SAFE-02",
+      "base_template": "SOUL-ONBODY",
+      "prompt": {
+        "task": "generate",
+        "prompt_prose": "{CHARACTER} stands on a construction site loading area at dawn, wearing a black canvas work jacket with a red #F42A23 hard hat and a black hi-vis vest, the Ub*** mark on the chest. Checking a delivery against a clipboard. (Calm, focused.) Soft directional light from the low sun at the left, gentle falloff into a grey container stack behind. Palette built around #0A0A0A with #F42A23 accents on the helmet only. Framed as a medium-wide shot at eye level, subject on the left third, clean space on the right.",
+        "ui": "Soul Cinema, Soul ID if available, 4:3, 2k, enhance off, batch 4, no reference image"
+      }
+    },
+    {
+      "id": "SITE-01",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "close view of black container doors with locking bars, one large red #F42A23 Ub*** mark",
+        "scene": "container yard by day, overcast",
+        "material": "matte black painted corrugated steel, galvanised lock rods",
+        "placement": "logo stencil-painted in red across both doors, crossing the door gap cleanly",
+        "camera": {
+          "shot": "medium close-up",
+          "angle": "straight on",
+          "lens": "50mm"
+        },
+        "lighting": "overcast skylight from the upper left, soft",
+        "color_grade": "black and grey, red only on the mark",
+        "composition": "symmetrical, mark centred",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry"
+        ]
+      }
+    },
+    {
+      "id": "SITE-02",
+      "base_template": "NB-MOCK-OOH",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ub*** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "approved Cinema Studio draft (d) for architecture",
+            "lock": "loose"
+          }
+        ],
+        "subject": "board-formed concrete warehouse facade with a dimensional Ub*** logo",
+        "scene": "flat grey morning sky, empty pale concrete forecourt, one red #F42A23 steel entrance portal",
+        "material": "brushed steel 3D letters standing off the concrete, red portal in powder-coated steel",
+        "placement": "logo mounted on the blank wall above the portal, casting a soft shadow",
+        "camera": {
+          "shot": "wide architectural",
+          "angle": "eye level, symmetrical",
+          "lens": "24mm tilt-shift look, verticals straight"
+        },
+        "lighting": "soft daylight from the upper left, long gentle shadows",
+        "color_grade": "concrete greys, red only on the portal",
+        "composition": "symmetrical, portal centred low, sky above",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry"
+        ]
+      }
+    },
+    {
+      "id": "SITE-03",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a forklift carrying a pallet wrapped in red #F42A23 stretch film down a warehouse aisle",
+        "scene": "high racking of grey steel, concrete floor with painted lane lines",
+        "material": "black forklift, red film, galvanised racking",
+        "placement": "no logo (pallet label composited later if needed)",
+        "camera": {
+          "shot": "medium",
+          "angle": "low, from the aisle end",
+          "lens": "35mm"
+        },
+        "lighting": "rows of overhead LED lines, fill from the open dock at the upper left",
+        "color_grade": "desaturated greys, red only on the pallet film",
+        "composition": "forklift centred, aisle vanishing point behind",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "SAFE-03",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a row of five red #F42A23 hard hats hanging on a black steel rack in a site cabin",
+        "scene": "site cabin wall of grey corrugated steel, hi-vis vests hanging below",
+        "material": "glossy helmet shells, black vests with silver tape",
+        "placement": "no logo (helmet front mark composited if needed)",
+        "camera": {
+          "shot": "medium",
+          "angle": "straight on",
+          "lens": "50mm"
+        },
+        "lighting": "daylight from a small window at the upper left, soft falloff to the right",
+        "color_grade": "desaturated greys, red only on the helmets",
+        "composition": "rhythmic row, slightly off-centre, wall texture filling the frame",
+        "text": [],
+        "keep_unchanged": []
+      }
+    }
+  ]
+}

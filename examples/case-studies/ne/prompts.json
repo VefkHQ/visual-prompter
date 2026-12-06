@@ -1,0 +1,451 @@
+{
+  "brand": "Ne*****",
+  "sector": "Metal manufacturing / steel fabrication (laser cutting, bending, welding)",
+  "status": "draft research",
+  "license": "All rights reserved. See ../README.md.",
+  "prompts": [
+    {
+      "id": "HERO-A",
+      "base_template": "CINEMA-STILL",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a fibre-laser cutting bed mid-cut, a fan of sparks under the head, one scarlet powder-coated sheet waiting on the side rack",
+        "scene": "daylight fabrication hall, high north-light windows, grey concrete floor, raw steel plate stacks",
+        "material": "mill-scale steel plate, slatted cutting bed, scarlet #FF402C powder coat on the waiting sheet only",
+        "placement": "laser head lower third, open grey hall above for the wordmark",
+        "camera": {
+          "shot": "wide establishing",
+          "angle": "slightly above the bed",
+          "lens": "set in UI"
+        },
+        "lighting": "cool overcast daylight from high windows at the upper right; sparks as the only warm light",
+        "color_grade": "steel grey and concrete, desaturated; scarlet only on the sheet",
+        "composition": "archetype B: graded atmosphere photo, upper 55% kept calm for the Ne***** wordmark composited in design tool",
+        "text": [],
+        "keep_unchanged": [
+          "scarlet #FF402C on one surface only"
+        ]
+      }
+    },
+    {
+      "id": "HERO-B",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ne***** N monogram artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "gloved hands guiding a scarlet steel sheet as a press brake folds it to 90 degrees",
+        "scene": "press brake bay, grey machine body, daylight workshop behind",
+        "material": "scarlet #FF402C powder-coated 3 mm sheet, the N monogram laser-cut through the flange, grey leather gloves",
+        "placement": "fold line at the centre, monogram cut-out visible on the rising flange",
+        "camera": {
+          "shot": "close-up",
+          "angle": "eye level with the punch",
+          "lens": "85mm"
+        },
+        "lighting": "cool daylight from the upper right, soft reflection along the bend",
+        "color_grade": "machine grey and white; scarlet only on the sheet",
+        "composition": "vertical, sheet fills the lower two thirds, clean grey above",
+        "text": [],
+        "keep_unchanged": [
+          "monogram geometry",
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "HERO-C",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ne***** N monogram artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a fold-open sample case holding eight small steel finish plates: mill scale, brushed, galvanised, scarlet powder coat, black powder coat",
+        "scene": "white #FFFFFF seamless studio",
+        "material": "grey felt inlay, steel plates, the N monogram stamped into the scarlet plate",
+        "placement": "case open at 110 degrees, plates in two rows",
+        "camera": {
+          "shot": "three-quarter",
+          "angle": "45 degrees from above",
+          "lens": "70mm"
+        },
+        "lighting": "soft daylight from the upper right, short shadow to the lower left",
+        "color_grade": "white and steel greys; scarlet on one plate only",
+        "composition": "case centred low, wide white margin",
+        "text": [],
+        "keep_unchanged": [
+          "monogram geometry",
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "base_template": "NB-DIAGRAM",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "an exploded view of laser-cut parts lifted out of a single steel sheet, the empty nest outline left behind",
+        "scene": "Bunker #151B21 seamless field",
+        "material": "raw steel parts with bright kerf edges; one part in scarlet powder coat",
+        "placement": "sheet at the bottom, parts floating above in a vertical column",
+        "camera": {
+          "shot": "orthographic three-quarter",
+          "angle": "30 degrees from above",
+          "lens": "100mm"
+        },
+        "lighting": "one cool rim light from the upper right picking out the kerf edges",
+        "color_grade": "Bunker and steel grey; scarlet on one part",
+        "composition": "vertical column centred, generous headroom",
+        "text": [],
+        "keep_unchanged": [
+          "scarlet #FF402C on one part"
+        ]
+      }
+    },
+    {
+      "id": "07A",
+      "base_template": "NB-TEXTURE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a scarlet sheet with a laser-cut grid of small angled slots and etched bend lines",
+        "scene": "flat sheet filling the frame",
+        "material": "scarlet #FF402C powder coat, slots cut through to white behind",
+        "placement": "grid running edge to edge, one etched bend line across the lower third",
+        "camera": {
+          "shot": "flat macro",
+          "angle": "90 degrees",
+          "lens": "100mm macro"
+        },
+        "lighting": "raking daylight from the right revealing the powder-coat texture",
+        "color_grade": "scarlet and white only",
+        "composition": "pattern full-bleed, no focal object",
+        "text": [],
+        "keep_unchanged": [
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "07B",
+      "base_template": "NB-TEXTURE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "the edge of a 10 mm laser-cut steel plate, kerf striations and a straw-to-blue heat tint",
+        "scene": "edge filling the frame",
+        "material": "raw steel, heat-tinted kerf",
+        "placement": "edge on a diagonal from lower left to upper right",
+        "camera": {
+          "shot": "extreme macro",
+          "angle": "edge-on",
+          "lens": "100mm macro"
+        },
+        "lighting": "cool side light from the upper right",
+        "color_grade": "steel grey with natural heat tint; no added scarlet",
+        "composition": "diagonal matches the monogram stroke",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "08",
+      "base_template": "NB-MOCK-PRINT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ne***** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "stationery artwork from design tool (card, letterhead, envelope, delivery note)",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a stationery set: scarlet and white business cards, letterhead, envelope, a delivery note on a clipboard, a steel rule",
+        "scene": "white #FFFFFF seamless table",
+        "material": "uncoated white paper, scarlet card stock, grey board clipboard, brushed steel rule",
+        "placement": "isometric grid layout, items aligned and evenly spaced",
+        "camera": {
+          "shot": "top-down flat-lay",
+          "angle": "90 degrees",
+          "lens": "50mm"
+        },
+        "lighting": "cool daylight from the upper right, short soft shadows to the lower left",
+        "color_grade": "white and greys; scarlet only on the cards",
+        "composition": "set slightly off-centre, generous margin for the folio",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "09A",
+      "base_template": "NB-MOCK-DEVICE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a rugged tablet on a steel workbench next to a bent bracket and a calliper",
+        "scene": "daylight workshop bench, grey concrete beyond, soft focus",
+        "material": "tablet screen as a flat #00FF00 key area for the UI from design tool",
+        "placement": "tablet at a slight angle, screen facing the camera",
+        "camera": {
+          "shot": "medium close-up",
+          "angle": "30 degrees above the bench",
+          "lens": "50mm"
+        },
+        "lighting": "cool daylight from the upper right, no screen glare",
+        "color_grade": "steel and concrete greys; the bracket in scarlet",
+        "composition": "tablet on the left two thirds, bracket on the right",
+        "text": [],
+        "keep_unchanged": [
+          "screen key area"
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "base_template": "NB-MOCK-OOH",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "poster artwork from design tool",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a backlit 6-sheet poster in a tram shelter on an industrial-district street",
+        "scene": "overcast daytime street, wet asphalt, grey warehouses, a cyclist passing blurred",
+        "material": "poster face showing Image 1 exactly, glass shelter, galvanised frame",
+        "placement": "shelter on the right third, poster facing the camera at 20 degrees",
+        "camera": {
+          "shot": "wide",
+          "angle": "eye level from across the street",
+          "lens": "35mm"
+        },
+        "lighting": "flat overcast daylight, poster backlight soft",
+        "color_grade": "wet greys, desaturated; scarlet only on the poster",
+        "composition": "poster readable, street leading lines to the left",
+        "text": [],
+        "keep_unchanged": [
+          "poster artwork"
+        ]
+      }
+    },
+    {
+      "id": "11A",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ne***** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "part tag artwork from design tool",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a bundle of square steel tubes strapped with scarlet polyester straps and a printed part tag",
+        "scene": "outdoor stock yard, gravel, overcast daylight, racks soft behind",
+        "material": "galvanised tube, scarlet #FF402C straps, white synthetic tag with the logo printed",
+        "placement": "bundle on timber bearers, tag hanging toward the camera",
+        "camera": {
+          "shot": "medium close-up",
+          "angle": "low three-quarter",
+          "lens": "70mm"
+        },
+        "lighting": "flat overcast daylight from the upper right",
+        "color_grade": "galvanised grey and gravel; scarlet only on straps and tag",
+        "composition": "vertical, tag at the upper third",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "11B",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ne***** N monogram artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a grey leather welding apron hanging on a steel hook, the N monogram embroidered in scarlet on the chest, gloves tucked in the pocket",
+        "scene": "workshop wall of grey painted blockwork",
+        "material": "split leather, scarlet thread embroidery, steel hook",
+        "placement": "apron centred, embroidery at eye level",
+        "camera": {
+          "shot": "medium",
+          "angle": "eye level",
+          "lens": "85mm"
+        },
+        "lighting": "cool daylight from the upper right, soft fall-off",
+        "color_grade": "greys; scarlet only on the embroidery",
+        "composition": "vertical, apron fills two thirds",
+        "text": [],
+        "keep_unchanged": [
+          "monogram geometry",
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "PROC-01",
+      "base_template": "CINEMA-STILL",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a laser head tracing a curve across a steel sheet, sparks spraying down through the slats",
+        "scene": "enclosed laser cell, grey machine guarding, daylight leaking through the viewing window",
+        "material": "raw steel sheet, slatted bed",
+        "placement": "head centred, spark fan below",
+        "camera": {
+          "shot": "close-up",
+          "angle": "low, level with the sheet",
+          "lens": "set in UI"
+        },
+        "lighting": "cool daylight from the upper right; sparks as the only warm light",
+        "color_grade": "steel grey, desaturated; no scarlet",
+        "composition": "head centred, dark lower third for the spark fan",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "PROC-02",
+      "base_template": "CINEMA-STILL",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a press brake punch meeting a scarlet sheet at the moment of the bend, gloved hands at the edge",
+        "scene": "press brake bay in a daylight workshop",
+        "material": "scarlet #FF402C powder-coated sheet, grey tooling",
+        "placement": "punch and die centred, sheet rising on both sides",
+        "camera": {
+          "shot": "close-up",
+          "angle": "eye level with the die",
+          "lens": "set in UI"
+        },
+        "lighting": "cool daylight from the upper right, soft reflection on the tooling",
+        "color_grade": "machine grey; scarlet only on the sheet",
+        "composition": "symmetric, bend line on the horizontal centre",
+        "text": [],
+        "keep_unchanged": [
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "PROC-03",
+      "base_template": "NB-TEXTURE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a fresh TIG weld seam joining two steel plates, rippled bead and heat tint",
+        "scene": "seam filling the frame",
+        "material": "stainless and mild steel, heat-tinted bead",
+        "placement": "seam on a diagonal from lower left to upper right",
+        "camera": {
+          "shot": "extreme macro",
+          "angle": "45 degrees",
+          "lens": "100mm macro"
+        },
+        "lighting": "cool side light from the upper right",
+        "color_grade": "steel grey with natural heat tint",
+        "composition": "diagonal matches the monogram stroke",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "KIT-02",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ne***** N monogram artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a single scarlet powder-coated sample plate with the N monogram laser-cut through it, standing on a grey steel base",
+        "scene": "grey #AAAAAA seamless studio",
+        "material": "scarlet powder coat, brushed steel base",
+        "placement": "plate centred, cut-out casting a shadow on the base",
+        "camera": {
+          "shot": "product",
+          "angle": "eye level",
+          "lens": "100mm"
+        },
+        "lighting": "soft daylight from the upper right, crisp cut-out shadow",
+        "color_grade": "grey; scarlet only on the plate",
+        "composition": "centred, wide margin",
+        "text": [],
+        "keep_unchanged": [
+          "monogram geometry",
+          "scarlet #FF402C"
+        ]
+      }
+    },
+    {
+      "id": "KIT-03",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Ne***** logo artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a stack of finish swatch cards on a ring, top card scarlet with the logo printed, others grey, black, galvanised",
+        "scene": "white #FFFFFF seamless studio",
+        "material": "thick card with real powder-coat swatches bonded on",
+        "placement": "stack fanned slightly, ring at the top left",
+        "camera": {
+          "shot": "top-down",
+          "angle": "75 degrees",
+          "lens": "70mm"
+        },
+        "lighting": "soft daylight from the upper right",
+        "color_grade": "white and greys; scarlet on the top card",
+        "composition": "fan centred, wide white margin",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "scarlet #FF402C"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "nano-banana-pro/mockup-print",
+  "model": "nano-banana-pro",
+  "title": "Print and stationery flat-lay",
+  "description": "Business cards, letterhead, envelope and notebook as an isometric flat-lay.",
+  "format": "json",
+  "tags": [
+    "mockup",
+    "print",
+    "stationery"
+  ],
+  "settings": {
+    "aspect_ratio": "4:3",
+    "resolution": "4K"
+  },
+  "variables": {
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "finish": {
+      "description": "How the logo is applied: printed, embossed, debossed, foil-stamped, engraved",
+      "example": "blind-debossed"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6",
+      "required": false
+    },
+    "logo_ref": {
+      "description": "Short description of the logo file",
+      "example": "horizontal lockup, transparent PNG"
+    },
+    "material": {
+      "description": "Surface material the logo sits on",
+      "example": "600gsm uncoated card"
+    },
+    "surface": {
+      "description": "Tabletop or ground surface",
+      "example": "pale travertine"
+    },
+    "tagline": {
+      "description": "A real tagline, 1–6 words",
+      "example": "Built to last"
+    }
+  },
+  "template": {
+    "task": "generate",
+    "references": [
+      {
+        "id": "Image 1",
+        "role": "logo artwork authority",
+        "lock": "exact"
+      },
+      {
+        "id": "Image 2",
+        "role": "business card / letterhead layout exported from your design file",
+        "lock": "layout+typography"
+      }
+    ],
+    "brand": {
+      "name": "{{brand}}",
+      "hex_primary": "{{hex_primary}}",
+      "hex_secondary": "{{hex_secondary}}"
+    },
+    "subject": "stationery set: business cards, letterhead, envelope, notebook, arranged as an isometric flat-lay",
+    "scene": "on a {{surface}} tabletop in a calm studio",
+    "material": "{{material}} (e.g. 600gsm uncoated card, colorplan stock)",
+    "placement": "logo {{finish}} (printed / blind-debossed / foil-stamped) at the sizes shown in Image 2",
+    "camera": {
+      "shot": "medium",
+      "angle": "isometric 3/4 top-down",
+      "lens": "50mm, everything in focus"
+    },
+    "lighting": "soft window light from upper left, gentle long shadows",
+    "color_grade": "paper whites and {{hex_primary}} card stock, neutral surroundings",
+    "composition": "items fill the central 80%, generous empty margin at the top",
+    "text": [
+      {
+        "quoted": "\"{{tagline}}\"",
+        "font": "as in Image 2",
+        "placement": "letterhead footer"
+      }
+    ],
+    "keep_unchanged": [
+      "logo geometry",
+      "layout from Image 2"
+    ],
+    "logo_lock": "Image 1 is the {{brand}} logo ({{logo_ref}}) and is the sole authority for the artwork. Reproduce it exactly as supplied: same silhouette, letterforms, openings, spacing, proportions and color {{hex_primary}}. Apply it only onto the {{material}} surface as if {{finish}}, following that surface's perspective, curvature, texture and lighting, integrated into the material itself.",
+    "output": "one photorealistic image; the only lettering is the logo and the quoted text[] items"
+  }
+}

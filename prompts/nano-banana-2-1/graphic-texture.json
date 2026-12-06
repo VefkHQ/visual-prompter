@@ -1,0 +1,67 @@
+{
+  "id": "nano-banana-2-1/graphic-texture",
+  "model": "nano-banana-2-1",
+  "title": "Graphic language texture",
+  "description": "Abstract texture or pattern derived from a brand's graphic language.",
+  "format": "json",
+  "tags": [
+    "texture",
+    "pattern",
+    "abstract"
+  ],
+  "settings": {
+    "aspect_ratio": "1:1",
+    "resolution": "2K"
+  },
+  "variables": {
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6",
+      "required": false
+    },
+    "material": {
+      "description": "Surface material the logo sits on",
+      "example": "600gsm uncoated card"
+    }
+  },
+  "template": {
+    "task": "generate",
+    "references": [
+      {
+        "id": "Image 1",
+        "role": "graphic element / pattern from your design file",
+        "lock": "shape"
+      }
+    ],
+    "brand": {
+      "name": "{{brand}}",
+      "hex_primary": "{{hex_primary}}",
+      "hex_secondary": "{{hex_secondary}}"
+    },
+    "subject": "the graphic element from Image 1 rendered as a physical {{material}} form (glass, acrylic, embossed paper, light trail)",
+    "scene": "abstract studio space",
+    "material": "{{material}}",
+    "placement": "form fills the frame, cropped at the edges",
+    "camera": {
+      "shot": "macro",
+      "angle": "frontal",
+      "lens": "macro, shallow depth of field"
+    },
+    "lighting": "soft gradient light with fine grain",
+    "color_grade": "{{hex_primary}} to {{hex_secondary}} gradient, rich blacks",
+    "composition": "abstract, edge-to-edge",
+    "text": [],
+    "keep_unchanged": [
+      "shape of the graphic element"
+    ],
+    "output": "one photorealistic image; the only lettering is the logo and the quoted text[] items"
+  }
+}

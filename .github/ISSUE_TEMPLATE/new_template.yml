@@ -1,0 +1,14 @@
+name: Template request
+description: Propose a new prompt template
+labels: [template]
+body:
+  - type: dropdown
+    attributes:
+      label: Model
+      options: [nano-banana-pro, nano-banana-2-1, higgsfield-soul, higgsfield-cinema-studio, grok-imagine, other]
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Use case, description: What image should this template produce? }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Draft prompt (optional), description: No real brand names or client work please }

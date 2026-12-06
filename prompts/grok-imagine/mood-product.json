@@ -1,0 +1,58 @@
+{
+  "id": "grok-imagine/mood-product",
+  "model": "grok-imagine",
+  "title": "Mood product shot with logo",
+  "description": "Editorial product shot. Attach the logo as a source image; region-edit if it drifts. 4–6 sentences in the order subject, details, art direction, light, colour, composition.",
+  "format": "prose",
+  "tags": [
+    "product",
+    "mood",
+    "logo"
+  ],
+  "settings": {
+    "aspect_ratio": "4:5"
+  },
+  "variables": {
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "object": {
+      "description": "Object",
+      "example": "water bottle"
+    },
+    "material": {
+      "description": "Material",
+      "example": "frosted glass"
+    },
+    "surface": {
+      "description": "Surface it rests on",
+      "example": "a slab of dark slate"
+    },
+    "scene": {
+      "description": "Scene",
+      "example": "a dim studio"
+    },
+    "finish": {
+      "description": "Logo finish",
+      "default": "etched"
+    },
+    "words": {
+      "description": "Quoted text, 1–6 words",
+      "example": "Stay cold"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6"
+    },
+    "aspect": {
+      "description": "Frame shape word",
+      "default": "Vertical"
+    }
+  },
+  "template": "A {{brand}} {{object}} made of {{material}} rests on {{surface}} in {{scene}}. The {{brand}} logo from the reference image appears exactly as supplied, {{finish}} directly into the {{material}}, following its curvature, with the words \"{{words}}\" set in a clean geometric sans below it. Premium editorial product photography, restrained and minimal. Soft directional light from the upper left with a gentle gradient shadow. Dominant {{hex_primary}} with {{hex_secondary}} accents against warm neutral tones. {{aspect}} frame, object on the right third, open space on the left."
+}

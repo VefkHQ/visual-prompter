@@ -1,0 +1,75 @@
+{
+  "id": "nano-banana-2-1/mockup-device",
+  "model": "nano-banana-2-1",
+  "title": "Device mockup with a blank screen",
+  "description": "Laptop or phone in a real setting. Screen stays a flat key colour so you can composite real UI later.",
+  "format": "json",
+  "tags": [
+    "mockup",
+    "device",
+    "ui"
+  ],
+  "settings": {
+    "aspect_ratio": "1:1 (crop to slot)",
+    "resolution": "2K"
+  },
+  "variables": {
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "device": {
+      "description": "Device type",
+      "example": "13-inch laptop"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6",
+      "required": false
+    },
+    "scene": {
+      "description": "Where the scene takes place",
+      "example": "a sunlit studio desk"
+    },
+    "screen_key_hex": {
+      "description": "Flat key colour for screens, composited later",
+      "example": "#00FF00"
+    }
+  },
+  "template": {
+    "task": "generate",
+    "references": [
+      {
+        "id": "Image 1",
+        "role": "device and scene mood reference",
+        "lock": "loose"
+      }
+    ],
+    "brand": {
+      "name": "{{brand}}",
+      "hex_primary": "{{hex_primary}}",
+      "hex_secondary": "{{hex_secondary}}"
+    },
+    "subject": "{{device}} (phone held in a hand / laptop on a desk / tablet on a stand)",
+    "scene": "{{scene}} with {{hex_primary}} accents in the environment",
+    "material": "device in matte graphite aluminium",
+    "placement": "the screen displays a uniform flat {{screen_key_hex}} fill, edge to edge, ready for compositing real UI later",
+    "camera": {
+      "shot": "close-up",
+      "angle": "slight 3/4",
+      "lens": "70mm, shallow depth of field"
+    },
+    "lighting": "soft directional light from the left, low screen glare",
+    "color_grade": "dark neutral environment, {{hex_primary}} accent light",
+    "composition": "screen plane large and unobstructed, fingers clear of the display",
+    "text": [],
+    "keep_unchanged": [
+      "flat screen fill"
+    ],
+    "output": "one photorealistic image; the only lettering is the logo and the quoted text[] items"
+  }
+}

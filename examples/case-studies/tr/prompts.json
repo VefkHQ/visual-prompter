@@ -1,0 +1,1564 @@
+{
+  "brand": "Tr***",
+  "sector": "technology / engineering company",
+  "status": "draft research",
+  "license": "All rights reserved. See ../README.md.",
+  "prompts": [
+    {
+      "id": "P01_APP-ICON",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A close macro photograph of the lower corner of a pale aluminium phone lying on a matte grey desk. Its screen shows a nearly empty home screen where one ultramarine app icon carries the Tr*** logo.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 only the idea of its upper right panel: a phone corner seen at a steep three-quarter angle, cropped by the frame, with one saturated app icon standing alone among empty pale icon outlines. Rebuild it as a real photograph. Do not copy the orange colour, the radial symbol, the line-drawing style, the poster or the browser tab."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the phone's home screen",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the phone's home screen: a light grey screen with rows of empty pale rounded squares and one ultramarine app icon carrying the white 3* logo. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "The bottom-left corner of a slim phone with a brushed pale aluminium frame, a thin black bezel and one side button visible on the edge. The screen shows Image 3 exactly: the light grey home screen with empty pale rounded squares and the single ultramarine icon with the white logo. The icon is the sharpest point of the picture and individual screen pixels are just visible on it. A faint fingerprint smear catches the light near the screen edge.",
+        "setting": "A matte paper-grey laminate desk. The stitched edge of a graphite desk mat crosses the far corner, soft and out of focus.",
+        "camera": "100 mm macro at f/5.6, looking down at about 35 degrees. The phone crosses the frame diagonally and its top and right edges leave the frame; the icon sits slightly right of centre. Shallow depth of field, focus on the icon.",
+        "lighting": "One large soft window light from the upper left, about 5600 K. A thin bright line runs along the phone's chamfer and a soft contact shadow falls to the lower right.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Exactly one coloured icon on the screen, the ultramarine one with the logo from Image 3; every other icon place stays an empty pale square.",
+          "The logo inside the icon matches Image 2 exactly.",
+          "Real glass, brushed metal and visible screen pixels at the point of focus."
+        ],
+        "constraints": [
+          "No orange anywhere.",
+          "No status bar, clock, labels or notification dots on the screen.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P02_LOGO-MAKRO",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "An extreme close-up of the lower left corner of a laptop screen where the Tr*** logo is being constructed on a grid, shot inside a server room with ultramarine perforated metal around it.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the closeness and the craft: the screen corner filling the frame at a slight angle, thin guide lines, small anchor points and a cursor on a white canvas, powder-coated perforated metal behind and a wire grille below, soft high-key light. Do not copy the letters on its screen or the orange colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the laptop screen",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the laptop screen: a pale design canvas with thin grey guide lines, the black 3* logo drawn very large, a few small coloured anchor points and a mouse cursor. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "The lower left corner of a laptop screen with a thin black bezel and a matte display. The screen shows Image 3 exactly; because the camera is so close, only part of it is in frame: the numeral 3 of the logo almost whole and the start of the ring, with the guide lines, the small anchor points and the cursor. Fine screen pixels are visible where the focus falls.",
+        "setting": "The laptop stands on a wire cable tray. Behind it is the perforated steel door of a server cabinet, powder-coated ultramarine #2B2BE0, with a faint scuff near a hinge. Everything except the screen is soft.",
+        "camera": "90 mm macro at f/4 from slightly below screen centre, the screen turned about 15 degrees to the right. The tray's wires blur across the bottom edge of the frame.",
+        "lighting": "One soft overhead panel light from the upper right, about 5000 K, plus the screen's own white glow lifting the blue metal near it.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The numeral 3 of the logo is drawn exactly as in Image 2: flat top bar, diagonal stroke, one round bowl.",
+          "Guide lines stay thin and straight; anchor points stay small, as in Image 3.",
+          "Perforated ultramarine metal and wire tray are real, slightly worn and out of focus."
+        ],
+        "constraints": [
+          "No orange anywhere.",
+          "No menus, toolbars or interface text on the screen.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P18_KEMER-TOKA",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A studio macro photograph of an ultramarine woven strap with a polished steel quick-release buckle, the Tr*** logo laser-engraved small on the buckle, on a matching ultramarine background.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the object and the way it is photographed: a wide woven nylon strap crossing the frame diagonally, a machined polished metal buckle at the centre, every thread of the weave readable, hard light with a deep shadow band across the strap, background in the same colour family as the strap. Do not copy the orange colour or the small engraved marks and letters on its buckle."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it laser-engraved small on the flat centre plate of the buckle. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          }
+        ],
+        "subject": "A 45 mm ballistic nylon strap in ultramarine #2B2BE0 with two rows of tone-on-tone stitching, threaded through a polished stainless steel two-part buckle with chamfered edges and two round release buttons. On the flat centre plate the logo from Image 2 is laser-engraved, about one third of the plate's width, matte grey against the polished steel. A few hairline scratches and one speck of lint on the weave keep it real.",
+        "setting": "A seamless ultramarine studio background, slightly darker toward the lower right.",
+        "camera": "100 mm macro at f/8. The strap runs from the upper left to the lower right and leaves the frame at both ends; the buckle sits exactly in the centre and is fully sharp.",
+        "lighting": "One hard light from the upper left, about 5200 K. It draws bright edges on the steel and throws a soft-edged shadow band across the upper part of the strap.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The engraved logo matches Image 2 exactly: three shapes, flat-topped 3, ring, square arch.",
+          "The strap and the background are the same ultramarine, the buckle is neutral steel.",
+          "Individual threads of the weave are visible."
+        ],
+        "constraints": [
+          "No other engraving, numbers or symbols on the buckle.",
+          "No orange.",
+          "No text, logos or symbols anywhere except those contained in Image 2.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P28_CAM-TOTEM",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A calm interior photograph of the reception of a small IT company at dusk: a tall frosted ultramarine glass panel with the Tr*** logo stands in front of a blue-washed wall, with a screen on a stand partly behind it.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the atmosphere and the materials: the dark ceiling with track lights, the wall washed in deep blue light, the free-standing frosted coloured glass slab that blurs whatever is behind it and tints the floor, the block of white daylight from the right, the low seating. Do not copy its brand name, its wall text, the face on its screen or its exact furniture and layout."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it applied in white vinyl on the frosted glass panel, rotated 90 degrees so it reads from bottom to top. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the frosted glass panel",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the frosted glass panel: the white 3* logo turned vertical and one small line of white monospace text near the bottom. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the screen on the stand",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the screen on the stand: a dark screen with one large dithered sphere made of small dots. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A free-standing slab of acid-etched glass, about 2.4 m tall and 0.9 m wide, tinted ultramarine #2B2BE0, on a slim steel base. Its face carries Image 3 exactly: the white vertical logo, matching Image 2, and the small line of text near the bottom. Behind the glass, a screen on a black steel stand shows Image 4; the part of the screen behind the glass is blurred and tinted blue. A low graphite stool and a small steel side table stand to the left.",
+        "setting": "A reception with a matte black open ceiling, an exposed cable tray and three track spotlights, grey raised-floor tiles with visible joints, and a long wall washed evenly in ultramarine light. To the right, a doorway opens to a bright white corridor.",
+        "camera": "28 mm at f/8, eye level, verticals straight. The glass slab stands right of centre and is completely inside the frame; the floor fills the lower third.",
+        "lighting": "One key: the cool white daylight from the corridor on the right, about 6000 K, grazing the edge of the glass. The blue wall wash is the fill. The glass throws a soft blue patch on the floor tiles.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The logo on the glass matches Image 2 exactly and reads bottom to top.",
+          "The glass is frosted: objects behind it are blurred, not clear.",
+          "Wall, glass and light stay in one ultramarine family; ceiling and floor are neutral dark grey."
+        ],
+        "constraints": [
+          "No lettering on the wall.",
+          "No people and no faces, including on the screen.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 4.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P29_DIZUSTU-BLOK",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A moody photograph of an open laptop standing on a block of finned cast aluminium in a dim technical room, its screen showing the ultramarine Tr*** website, with one streak of warm low sun crossing the foreground.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the light and the restraint: a dim cool grey room, the laptop screen as the brightest thing, one warm streak of low sunlight with a small flare in the lower foreground, a heavy raw block as the pedestal, a blurred upright in front. Do not copy the website on its screen, its stone or its exact framing."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the laptop screen",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the laptop screen: an ultramarine website hero with the white 3* logo at the top left, a few menu words, a large two-line headline, one button and a thin-line wireframe sphere on the right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A silver aluminium laptop, open, with a thin black bezel. The screen shows Image 3 exactly and completely, edge to edge, with no browser bar. It stands on a large block of cast aluminium with deep cooling fins along its front, the metal dull with a few bright machining marks; beside the block lies a short offcut of raw concrete.",
+        "setting": "A dim grey room with smooth plaster walls and the frame of a steel door behind. In the left foreground an out-of-focus steel post crosses the frame vertically.",
+        "camera": "50 mm at f/4, slightly below the screen centre, the laptop turned about 10 degrees to the right, placed in the upper middle of the frame with open wall on both sides. The whole laptop is inside the frame.",
+        "lighting": "One key: a narrow streak of low evening sun entering from the lower left, about 3000 K, catching the fins and the concrete and making a small flare at the bottom edge. The room itself is cool and dim; the screen glows ultramarine and tints the top of the block.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The whole screen from Image 3 is visible and unchanged, with the logo matching Image 2.",
+          "The pedestal is finned cast aluminium, not stone.",
+          "One warm streak of sun against a cool dim room."
+        ],
+        "constraints": [
+          "No keyboard glow, cables, mugs or other props.",
+          "No people.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P30_SALON-LED",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A symmetrical photograph from the back of a dark event hall on the morning of a company day: a very wide LED wall above the stage shows the Tr*** opening slide and floods the empty chairs and floor with ultramarine light.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the room and the way the screen lights it: the dark hall with a ceiling grid and small downlights, the wide LED wall as the only real light source, its colour spilling over rows of metal chairs, the glossy floor and the ceiling, the centred view from the back. Do not copy its slide, its words or its green colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the stage LED wall",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the stage LED wall: a dark slide with a large stepped ultramarine block filled with a fine dot grid, a time in the top left, two small pill labels, an event title in three short lines and the white 3* logo at the lower right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A wide LED wall, about seven units wide to two high, mounted above a low black stage with three floor monitors along its front edge. The wall shows Image 3 exactly and completely. In front of it stand rows of slim black steel chairs; the last two rows on the left are still stacked in two short piles, as if setup is not finished.",
+        "setting": "A large black-box hall with a dark ceiling grid, small recessed downlights and a polished dark concrete floor that mirrors the screen faintly.",
+        "camera": "35 mm at f/5.6, centred on the hall's axis from the back at standing eye height, verticals straight. The screen sits in the middle band of the frame with dark space left and right.",
+        "lighting": "One key: the LED wall itself. Its ultramarine light rims every chair back, washes the floor and reaches the ceiling grid; the downlights are dim points only.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The slide from Image 3 is complete and flat on the LED wall, with the logo matching Image 2.",
+          "The spill light in the room is ultramarine, matching the slide.",
+          "Fine LED module seams are just visible on the wall."
+        ],
+        "constraints": [
+          "No people.",
+          "No green light.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P31_KURSU",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A low-angle event photograph of a presenter at a lectern on a round stepped stage, in front of a huge curved LED backdrop showing the Tr*** ring and logo.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the camera position and the stage: the very low view from the front left corner, the curved steps with small edge lights sweeping through the foreground, the glossy stage floor mirroring the backdrop, the lectern at the left third, the backdrop larger than the frame. Do not copy the person, the event name, the logo or the teal colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it applied in white on the front panel of the lectern. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the curved LED backdrop",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the curved LED backdrop: an ultramarine dithered gradient with one very large pale dithered ring on the right with the white 3* logo and two short lines of title inside it; the left half stays calm. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A presenter stands behind a slim matte ink-black lectern with a thin gooseneck microphone. The front panel of the lectern carries the logo from Image 2 in white. The presenter is an ordinary person in a dark knit jumper and trousers, seen from the side and slightly behind, face turned toward the audience and away from the camera, one hand resting on the lectern. Behind them the curved LED wall shows Image 3 exactly, the large ring filling the right half of the frame.",
+        "setting": "A round stage with three curved steps in gloss black, a small white light set into each step edge, and a dark hall beyond.",
+        "camera": "24 mm at f/4 from the front left corner, about 40 cm above the floor, looking up and across. The presenter and lectern are in the left third; the steps curve through the lower right.",
+        "lighting": "One key: a soft front stage light from the upper left on the presenter, about 4500 K. The LED backdrop gives a strong ultramarine fill and reflects in the stage floor.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The lectern logo and the logo on the backdrop both match Image 2 exactly.",
+          "The presenter's face is not readable; no resemblance to any real person.",
+          "The backdrop keeps the layout of Image 3 with the ring on the right."
+        ],
+        "constraints": [
+          "No other event names, sponsor logos or text.",
+          "No audience heads in the foreground.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P33_METAL-ROZET",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A macro photograph of a mirror-polished metal pin in the exact shape of the stacked Tr*** logo, resting on softly folded ultramarine knit fabric.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the subject and its realism: a small die-cut polished metal pin lying on fine knit fabric with deep soft folds, every knit loop readable, mirror reflections in bands across the metal, a soft contact shadow, a dark fold in the lower half. Do not copy the shape of its pin, the graphic text at its top and bottom, or its line and caption."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it made as a die-cut polished metal pin in the exact outline of the logo. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          }
+        ],
+        "subject": "A die-cut pin about 25 mm wide in mirror-polished nickel with crisp bevelled edges. Its outline is exactly the stacked logo from Image 2: the large flat-topped numeral 3 on the left, the ring at the upper right and the square arch below the ring, the three pieces sitting close together as one pin. The metal reflects soft dark and light bands. It rests on fine-gauge merino knit in ultramarine #2B2BE0, with one or two stray fibres near it.",
+        "setting": "Only the fabric: it fills the frame, with a diagonal ridge running from the lower left to the upper right and a deep shadowed fold in the lower third.",
+        "camera": "90 mm macro at f/5.6, looking down at about 60 degrees. The pin is centred slightly above the middle; the top and bottom of the frame fall softly out of focus and stay calm.",
+        "lighting": "One soft light from the upper right, about 5600 K, raking across the knit so every loop casts a tiny shadow; a soft contact shadow sits under the pin to the lower left.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The pin outline matches Image 2 exactly: three shapes, nothing added, nothing merged or rounded off.",
+          "Plain polished metal, no enamel colour, no engraving.",
+          "The upper and lower fifths of the frame stay empty fabric."
+        ],
+        "constraints": [
+          "No printed or embroidered text, lines or labels on the fabric.",
+          "No second pin.",
+          "No text, logos or symbols anywhere except those contained in Image 2.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P34_KIRTASIYE",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "An isometric studio photograph of Tr*** printed pieces laid on a pale grey surface in hard sunlight: a black paper bag with the logo, a dithered cover sheet, a service document and a stack of business cards.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the arrangement and the light: objects lying flat and seen from above at about 45 degrees with parallel edges, cropped by the frame, hard sun-like light from the upper left with long crisp shadows, fibrous dark bag paper, a ribbon handle, a thick card stack with coloured edges. Do not copy its brand name, its words, its insurance form or its light blue colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 6. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the front of the paper bag",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the front of the paper bag: an ink-black face with the 3* logo printed very large in ultramarine. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the loose cover sheet",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the loose cover sheet: a grainy dithered gradient from ultramarine to pale lilac with one large soft arc and no text. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 5,
+            "role": "the finished artwork for the white document",
+            "use": "exact",
+            "keep": "Image 5 is the artwork for the white document: a small ultramarine 3* logo, a short heading and a ruled two-column table of small monospace rows. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 6,
+            "role": "the finished artwork for the top business card",
+            "use": "exact",
+            "keep": "Image 6 is the artwork for the top business card: plain ultramarine with the white 3* logo. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Four pieces. A large paper carrier bag lying flat in the upper half, made of fibrous ink-black #111214 paper with ultramarine cotton ribbon handles; its face shows Image 3. Below it on the left, a single sheet showing Image 4. At the lower right, a white document showing Image 5, partly leaving the frame. At the right edge, a 2 cm stack of business cards with ultramarine painted edges, the top card showing Image 6. A small brushed-steel USB security key lies between the bag and the document.",
+        "setting": "A seamless matte surface in pale cool grey #F3F4F6.",
+        "camera": "85 mm at f/11 from above at about 45 degrees, the pieces rotated about 30 degrees so their edges run diagonally and parallel. The bag and the document are cropped by the frame edges.",
+        "lighting": "One hard light from the upper left, about 5200 K, like direct sun: every piece throws a long, sharp shadow toward the lower right, and the bag's fold casts its own thin shadow.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Each printed face shows its artwork unchanged, with every logo matching Image 2.",
+          "Bag paper is black and fibrous; logo on it is ultramarine.",
+          "Hard, parallel shadows from one direction only."
+        ],
+        "constraints": [
+          "No light blue or teal paper; the only colours are ultramarine, pale lilac, black, white and grey.",
+          "No hands, pens or plants.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 6.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P35_METRO-TOTEM",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A long-exposure photograph of a free-standing digital advertising totem on an underground metro platform. The totem is perfectly sharp and shows the Tr*** poster while a train and a passer-by blur behind it.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the composition and the motion: the totem dead centre in front of a square column, seen straight on, the coffered concrete ceiling with strip lights converging behind it, a train streaking past and blurred walkers, the screen mirrored in polished floor tiles. Do not copy its symbol, its artwork, the yellow train or the cyan colour cast."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the totem screen",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the totem screen: a vertical ultramarine poster with a short headline at the top, a large dithered ring with the stacked white 3* logo in its centre, and two thin ticker bands near the bottom. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A black powder-coated steel totem with a portrait screen behind glass, a solid plinth and a slim cap, standing against a square column. The screen shows Image 3 exactly and completely. Behind it a white metro train with one ultramarine stripe passes as horizontal streaks; one walker in a dark coat is a soft blur at the left, far from the screen.",
+        "setting": "An underground platform with a coffered concrete ceiling, long neutral-white strip lights, a tactile strip along the platform edge and large polished grey granite floor tiles.",
+        "camera": "35 mm at f/8 on a tripod, straight on and centred, verticals straight, about one second of exposure. The totem takes the middle of the frame with floor filling the lower quarter.",
+        "lighting": "One key: the ceiling strip lights from above, about 5000 K. The screen adds its own ultramarine glow, which mirrors softly in the floor tiles in front of the plinth.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The poster from Image 3 is flat, complete and sharp, with the logo matching Image 2.",
+          "The totem is sharp; the train and the walker are motion-blurred.",
+          "Nobody overlaps the screen."
+        ],
+        "constraints": [
+          "No readable signs, route maps or station names.",
+          "No yellow train and no cyan cast.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P36_BASKI-YAKIN",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A close studio photograph of a Tr*** booklet with a dithered ultramarine cover and a white card lying on it, wedged between a concrete block and an aluminium profile in hard light.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the closeness and the textures: printed pieces lying diagonally and cropped by the frame, visible paper tooth breaking up the gradient, thin printed white lines, raw concrete with pores, a hard shadow cutting across the upper left corner. Do not copy its wording, its circular mark or its exact gradient."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 4. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the booklet cover",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the booklet cover: a grainy dithered gradient from black through ultramarine to pale lilac, thin white crosshair lines dividing the page and a small white 3* logo at the centre. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the white card",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the white card: a short three-line statement in black sans-serif, a small black 3* logo and a few tiny monospace lines. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A thick booklet lying at about 30 degrees, its cover showing Image 3; the paper is uncoated and its tooth is visible in the ink. On its upper right half lies a white uncoated card showing Image 4, overlapping the cover. The booklet's spine edge shows a stack of trimmed pages.",
+        "setting": "At the upper right, a block of raw concrete with small air holes; at the lower left, a length of clear-anodised aluminium extrusion with a fine brushed grain. A matte black surface shows in the upper left corner.",
+        "camera": "70 mm at f/8 from above at about 50 degrees, very close: the booklet, the card, the concrete and the aluminium all run out of the frame.",
+        "lighting": "One hard light from the upper left, about 5000 K. An out-of-frame edge throws a sharp diagonal shadow across the top left corner of the cover.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The cover and the card show their artwork unchanged, logos matching Image 2.",
+          "Paper tooth and print grain are visible; nothing looks glossy.",
+          "Crosshair lines stay thin, straight and white."
+        ],
+        "constraints": [
+          "No extra printed words beyond those in Image 4.",
+          "No plants, pens or hands.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 4.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P37_LIGHTBOX-IKILI",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A frontal night photograph of two illuminated poster cases side by side on a raw concrete wall, lit by one linear lamp above, showing two Tr*** posters.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the place and its discipline: the strict frontal symmetry, the raw concrete with its grid of formwork holes and one vertical joint, the single linear lamp above pouring light down the wall, the two rounded stainless poster frames, dark clipped hedges at both sides, the dark ground. Do not copy the posters, their Arabic and Latin wording, or the small caption texts floating around the picture."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 4. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the left poster",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the left poster: ultramarine, filled by a very large dithered stacked 3* logo in white pixels, with a short headline at the bottom. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the right poster",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the right poster: black, with three stacked words in large white type, three small squares beside them, a small white 3* logo at the top right and a band of ultramarine dither at the bottom. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Two identical portrait poster cases with rounded corners and slim brushed stainless frames, mounted side by side with a small gap, softly back-lit. The left case shows Image 3 and the right case shows Image 4, each complete and flat behind glass with a faint reflection. A narrow louvred steel vent sits low in the concrete to the far right.",
+        "setting": "A raw concrete wall with a regular grid of formwork holes and one vertical joint running between the two cases, dark clipped hedges at the left and right edges, dark asphalt in front.",
+        "camera": "40 mm at f/8, perfectly frontal and centred, verticals straight. The cases sit in the middle band of the frame with concrete above and ground below.",
+        "lighting": "One key: a recessed linear lamp above the cases, about 4000 K, washing down the concrete and fading to black toward the corners. The posters glow from behind.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Both posters are complete, flat and unchanged, logos matching Image 2.",
+          "The wall is real raw concrete with formwork holes.",
+          "The scene is night; only the lamp and the two cases give light."
+        ],
+        "constraints": [
+          "No caption text anywhere outside the two posters.",
+          "No people or cars.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 4.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P38_CAM-YONLENDIRME",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A quiet architectural photograph of an office stairwell where a balustrade of ultramarine tinted glass carries white wayfinding lettering and the Tr*** logo, against grey concrete and perforated panels.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the idea and the palette: an almost colourless concrete and perforated-panel interior in which only the tinted glass has colour, the perforation pattern showing through the glass, white cut-vinyl lettering sitting on the glass, a round raw concrete column behind, stainless fixings and a handrail. Do not copy its brand name, its symbol or its wording."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it applied in white cut vinyl on the right-hand glass panel. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the wayfinding lettering",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the wayfinding lettering: a white pixel icon followed by the words Level 3 and three tiny lines of monospace text. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Two panels of laminated glass tinted ultramarine #2B2BE0, forming a balustrade that steps down to the right, held by round stainless fixings. On the left panel, white cut vinyl shows Image 3 exactly. On the right panel the logo from Image 2 is applied in white vinyl at the same cap height. The vinyl is opaque and matte, with a hair-thin shadow on the wall behind where light passes the glass.",
+        "setting": "A stairwell with a round raw concrete column showing formwork marks, a wall of white perforated acoustic panels and a white ceiling. A brushed steel handrail enters from the left. Through the glass, the perforations and the column read in deeper blue.",
+        "camera": "50 mm at f/8 from a lower landing looking slightly up, the glass seen at about 25 degrees so its top edge falls toward the right. Close framing: the glass runs out of the frame at the bottom and right.",
+        "lighting": "One key: soft daylight from a skylight above and behind the camera, about 6000 K. No hard shadows; the glass edge shows as a dark blue line.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The logo on the right panel matches Image 2 exactly; the lettering on the left matches Image 3.",
+          "Everything except the glass is neutral grey or white.",
+          "The glass is transparent tinted glass, not an opaque board."
+        ],
+        "constraints": [
+          "No other signs, door numbers or stickers.",
+          "No people.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P39_DIREK-PANO",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A frontal photograph looking up at a tall box sign fixed to a galvanised steel pole against a clear blue sky, showing the Tr*** sign face.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the object and the day: the box sign clamped to a weathered galvanised pole, seen straight on from below, the flat cloudless sky as the only background, sun from the upper right lighting the sign's side return and leaving its underside dark, rivets and slight ripples in the painted sheet. Do not copy its wording, its logo or its stripe artwork."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the sign face",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the sign face: a pale grey upper part with two short lines of text and the black 3* logo, and a lower part filled with fine vertical ultramarine stripes forming a stepped arc. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A portrait box sign about one unit wide to two high, made of painted sheet metal with small rivets along its edges, clamped to a round galvanised pole with a spangled zinc surface and a rust streak below the lower clamp. The front face shows Image 3 exactly, flat and complete. A small grey antenna box and a black cable tie sit on the pole just under the sign.",
+        "setting": "Nothing but clear sky, a deep even blue fading slightly lighter toward the bottom.",
+        "camera": "85 mm at f/8 from the ground, straight on, the pole exactly on the vertical centre line. The sign sits in the middle of the frame with sky all around.",
+        "lighting": "One key: midday sun from the upper right, about 5600 K. The right return of the box is bright, the underside is in deep shadow, and a faint streak of weathering runs down the pale part of the face.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The sign face from Image 3 is complete and flat, logo matching Image 2.",
+          "The pole is weathered galvanised steel and continues above and below the sign.",
+          "The sky is empty: no clouds, birds, wires or buildings."
+        ],
+        "constraints": [
+          "No other signs or stickers on the pole.",
+          "No lens flare.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "P41_DOSYA-EL",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A studio photograph of a hand holding two tabbed black card folders against a soft grey background, the front folder carrying a huge tone-on-tone Tr*** logo in gloss varnish, with a blurred ultramarine shape in the foreground.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the gesture and the print finish: a bare forearm reaching in from the right and holding two stepped tabbed folders by the lower edge with spread fingers, the folders cropped by the left edge, textured matte black board with a large tone-on-tone gloss print that only shows where light hits it, a soft grey gradient background, a strongly blurred colourful shape in the foreground. Do not copy its brand name, its script lettering, its symbol or the acid green colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it printed small in white on the tab of the rear folder. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the front folder face",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the front folder face: black with a huge cropped 3* logo in barely lighter glossy black, two tiny white monospace lines at the top left and a small white stacked 3* logo at the top right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Two file folders of thick, fibrous ink-black #111214 board with rounded tabs, one behind the other and offset. The front face shows Image 3: the huge cropped logo appears only as a gloss varnish catching the light, with the tiny white lines and the small white logo printed crisp on top. The rear folder's tab carries the logo from Image 2, small and white. A hand with short natural nails holds the folders from below, fingers spread across the front, skin with real texture and small creases.",
+        "setting": "A smooth studio background grading from mid grey at the top to pale grey at the bottom. In the lower foreground, a loosely coiled ultramarine cable is so far out of focus that it reads only as soft blue shapes.",
+        "camera": "70 mm at f/4. The folders occupy the upper left and are cropped by the left edge; the forearm enters from the lower right. Focus on the front folder's top right corner.",
+        "lighting": "One large soft light from the upper left, about 5600 K, angled so the gloss varnish lights up across the middle of the folder; soft shadow of the hand on the board.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The small white logo on the tab matches Image 2 exactly; the large varnish logo has the same shapes.",
+          "The big logo is tone-on-tone gloss, not white ink.",
+          "The hand looks natural: five fingers, real skin."
+        ],
+        "constraints": [
+          "No acid green; the only colour accent is ultramarine.",
+          "No jewellery, watch or sleeve.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K01_KITAPCIK-ACIK",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A hard-flash studio photograph of several copies of a Tr*** booklet fanned open against pure black, their pages printed in ultramarine and pale grey with stepped pixel shapes.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the staging: several thin booklets standing and fanned so pages rise diagonally through the frame, pure black background, hard flash from the upper right, strong perspective, a single spot colour bouncing between pages. Do not copy its wording, its typeface, or the neon green."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 5. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the front cover",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the front cover: ultramarine with a huge cropped black lowercase word and a pale grey stepped pixel shape. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the left inside page",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the left inside page: pale grey with a heading, a column of small body text and an ultramarine pixel block at the bottom. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 5,
+            "role": "the finished artwork for the right inside page",
+            "use": "exact",
+            "keep": "Image 5 is the artwork for the right inside page: ultramarine with a white stepped pixel shape cutting diagonally across it and a short heading. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Three saddle-stitched booklets on uncoated paper, fanned open. The nearest closed copy at the left shows Image 3. The open copy in the centre shows Image 4 on its left page and Image 5 on its right page. Pages curve slightly and their cut edges catch the light.",
+        "setting": "Pure black studio background and floor, nothing else.",
+        "camera": "60 mm at f/8 from slightly below page height; the booklets run out of the frame at the top, right and bottom.",
+        "lighting": "One hard flash from the upper right, about 5600 K, with fast fall-off so the background stays black.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Each page shows its artwork unchanged.",
+          "The only colours are ultramarine, pale grey, black and white.",
+          "Paper is matte and uncoated."
+        ],
+        "constraints": [
+          "No green.",
+          "No hands or clips.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 5.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K02_KAT-PANOSU",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A documentary-style photograph of an illuminated floor directory in a slim aluminium frame on a raw concrete office wall, showing the Tr*** Level 3 directory, with a blurred dark object in the foreground.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the found, unposed feeling: the stained raw concrete wall, a softly glowing opal panel with uneven light inside it, a dark out-of-focus shape filling the lower left corner, a black steel balustrade with a handrail at the right, a patch of warm daylight on the concrete. Do not copy its wording or its oak frame."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the directory panel",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the directory panel: white, with a large Level 3 at the top left, a ruled list of room names with small codes on the right and a small black 3* logo; the lower half is empty. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A portrait light panel in a slim clear-anodised aluminium frame, mounted on the wall. Its opal face shows Image 3 exactly; the light behind it is slightly uneven, brighter in a band across the lower half.",
+        "setting": "A stairwell landing with a raw concrete wall showing formwork joints and water stains, a strip of expanded metal mesh at the far left, and a black steel balustrade with a brushed steel handrail at the lower right. The back of a monitor, dark and blurred, fills the lower left corner.",
+        "camera": "50 mm at f/2.8 from about 20 degrees to the right of the panel; focus on the panel, foreground strongly blurred.",
+        "lighting": "One key: warm afternoon daylight from the left, about 4200 K, falling as a diagonal patch on the concrete. The panel adds cool white light of its own.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The directory from Image 3 is complete and readable, logo matching Image 2.",
+          "Raw, stained concrete; nothing looks new or rendered.",
+          "Foreground object stays an unreadable dark blur."
+        ],
+        "constraints": [
+          "No other signage.",
+          "No people.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K03_YURUYEN-MERDIVEN",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A symmetrical photograph from the top of the escalators in an underground station: a very long backlit board on the tiled wall shows the Tr*** campaign and lights the stainless handrails below it.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the location and geometry: the long luminous board spanning the wall above two escalators, seen straight on, the metal coffered ceiling with a few round downlights, dark tiled walls, stainless handrails curving up in the foreground and catching the board's colour. Do not copy its campaign, its wording, its logo or the pink colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the long backlit board",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the long backlit board: ultramarine with the white 3* logo at the left, a mosaic of dithered square tiles in the middle and a large two-line question at the right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A backlit advertising board about four and a half times wider than tall, flush in a dark tiled wall. It shows Image 3 exactly and completely. Below it two escalators descend into a dim shaft; their black rubber handrails and stainless balustrades curve toward the camera.",
+        "setting": "An underground concourse with a grey metal panel ceiling, four round downlights, and dark glazed wall tiles. Two small blank grey safety plates sit on the wall between the escalators.",
+        "camera": "28 mm at f/5.6, centred and frontal from the upper landing, verticals straight; the board sits just above the middle of the frame.",
+        "lighting": "One key: the board itself, a cool ultramarine-white glow reflecting in the stainless steel and the tiles. The ceiling downlights are secondary.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The board from Image 3 is flat and complete, logo matching Image 2.",
+          "Its ultramarine light reflects in the handrails.",
+          "Symmetrical, frontal view."
+        ],
+        "constraints": [
+          "No pink.",
+          "No readable text on the safety plates; no people.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K04_PERON-EKRAN",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A long-exposure photograph of a portrait digital screen on a metro platform showing a Tr*** event poster, sharp against a stainless steel train streaking past behind it.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the contrast of stillness and speed: the slim black-framed portrait screen standing sharp in the centre while a ribbed stainless train fills the whole background as horizontal motion blur, flat neutral platform light. Do not copy the portrait, the event name, the wording or the purple colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the screen",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the screen: an event poster with a dithered ring on ultramarine in the upper part, a black lower part with a tall stack of five large white capital words, the white 3* logo at the top right and a small label at the bottom. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A portrait digital screen in a slim black frame on two square steel legs. It shows Image 3 exactly and completely. Behind it a ribbed stainless steel metro train passes at speed, its windows and doors reduced to soft horizontal bands.",
+        "setting": "A platform edge with a white tiled wall glimpsed above the train and a dark ceiling beam with conduit at the very top.",
+        "camera": "50 mm at f/11 on a tripod, straight on, half a second of exposure; the screen is centred and almost full height.",
+        "lighting": "One key: flat overhead platform strip light, about 4800 K. The screen's glow adds a faint ultramarine edge to its own frame.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The poster from Image 3 is complete, flat and sharp, logo matching Image 2.",
+          "The train is fully motion-blurred.",
+          "No human face anywhere."
+        ],
+        "constraints": [
+          "No purple.",
+          "No station names or route numbers.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K05_UNIPOLE",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A plain documentary photograph of a large roadside billboard on a single steel pole under an overcast sky, its white slatted face carrying only the Tr*** logo, huge and black.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the object and its honesty: the triangular unipole billboard seen from below at a slight angle, the face made of narrow vertical slats that slice the lettering, the rusty frame and streaks, the row of small floodlights on arms along the top, the visible steel structure behind, the flat grey-blue sky. Do not copy its word."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it painted very large in black across the white slatted face of the billboard. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          }
+        ],
+        "subject": "A billboard about three times wider than tall on a thick white-painted steel pole. Its face is made of narrow vertical white slats with thin dark gaps. Across it, filling about 70 percent of the width, is the logo from Image 2 in black: the flat-topped 3, the ring and the square arch, each cut by the slat gaps but otherwise exact. Rust streaks run down from the top frame and six small floodlights on thin arms lean over the upper edge.",
+        "setting": "An even, hazy pale grey-blue morning sky with no clouds or other objects.",
+        "camera": "70 mm at f/8 from the ground, about 15 degrees to the left of the face; the billboard sits in the upper two thirds and the pole is cut by the bottom edge.",
+        "lighting": "One key: soft overcast daylight from above, about 6500 K; faint shadows of the lamp arms on the face.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Only the three logo shapes on the face, matching Image 2 exactly.",
+          "Slats, rust and floodlights are present and real.",
+          "Empty sky."
+        ],
+        "constraints": [
+          "No other words, numbers or operator plates.",
+          "No cars, trees or wires.",
+          "No text, logos or symbols anywhere except those contained in Image 2.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K06_UCLU-VITRIN",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A frontal photograph of three backlit poster cases set into a brushed stainless steel wall in a transit hall, showing a three-part Tr*** poster series.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the setting: three identical portrait poster cases in a row, flush in brushed stainless panels with soft horizontal highlights, a steel rail below them, pale stone floor, the centre glass reflecting the hall behind the camera. Do not copy the posters, the brand name or the purple colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 5. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the left poster",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the left poster: dark with an ultramarine glow, the white 3* logo large at the top and a thin white circuit-like line path. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the centre poster",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the centre poster: a soft dithered ultramarine image with the white 3* logo in the very middle. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 5,
+            "role": "the finished artwork for the right poster",
+            "use": "exact",
+            "keep": "Image 5 is the artwork for the right poster: dark, with one short word repeated in a staircase of twelve lines that get shorter step by step. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Three portrait cases with black inner frames, evenly spaced. From left to right they show Image 3, Image 4 and Image 5, each complete and flat behind glass. The middle glass carries a faint reflection of a bright corridor.",
+        "setting": "A wall of large brushed stainless panels with visible joints, a round steel rail along the bottom, and a strip of pale grey stone floor.",
+        "camera": "40 mm at f/8, frontal and centred, verticals straight; the three cases span the frame with steel above and below.",
+        "lighting": "One key: diffuse ceiling light from above, about 4500 K, giving the steel long soft highlights. The posters are lit from behind.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "All three posters complete and unchanged, logos matching Image 2.",
+          "Brushed stainless steel reads as real metal.",
+          "Even spacing and frontal symmetry."
+        ],
+        "constraints": [
+          "No purple.",
+          "No people in front of the cases.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 5.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K07_SANTIYE-PERDESI",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A daylight street photograph of a long white construction hoarding under a concrete overpass, printed with the Tr*** artwork, with the overpass shadow falling diagonally across it.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the urban setting and scale: a tall white panelled hoarding running the width of the frame, visible panel joints, a concrete overpass with a railing above, a granite sett pavement in front, strong sun with the shadow edge crossing the hoarding. Do not copy its brand, wording or pink artwork."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the hoarding print",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the hoarding print: white, with one large framed image of dithered ultramarine rings in the middle, the black 3* logo above it and a few small vertical lines of text around it. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A hoarding about 2.4 m tall made of white painted panels with thin vertical joints every 1.2 m. It shows Image 3 across its visible length; the joints cut through the print. Scuffs and a little dirt mark the bottom edge.",
+        "setting": "Above, the underside and edge of a concrete overpass with a steel railing and a strip of sky at the upper left. Below, a pavement of grey granite setts with a few weeds in the joints.",
+        "camera": "35 mm at f/8 from across the pavement, about 10 degrees off frontal; the hoarding fills the middle band.",
+        "lighting": "One key: high sun from the upper left, about 5600 K. The overpass throws a diagonal shadow over the top left of the hoarding; the rest is bright.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The print from Image 3 is complete in the centre of the frame, logo matching Image 2.",
+          "Panel joints and scuffs are visible.",
+          "Only white, ultramarine and black on the hoarding."
+        ],
+        "constraints": [
+          "No pink.",
+          "No people, bikes or cars.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K08_KUTU-EL",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A dramatic side-lit photograph of two hands holding a black canvas kit bag with cotton tape handles, screen-printed with Tr*** lettering, a second patterned bag lying behind it.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the light and the handling: hard side light with deep shadows, two hands gripping the bag at the top right and bottom centre, long tape handles curling and casting shadows across the print, tightly woven canvas that slightly breaks the ink, the object lying diagonally. Do not copy its brand, wording or green colours."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 4. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the front face of the bag",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the front face of the bag: black, with three lines of large white capitals, a small pixel icon and the 3* logo in pale ultramarine at the lower left. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the second bag behind",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the second bag behind: black canvas covered with a large ultramarine stepped pixel pattern. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A flat, stiff kit bag in tightly woven ink-black cotton canvas with long black cotton tape handles. Its face shows Image 3, the print sitting in the weave. Behind and above it lies a second bag showing Image 4. One hand lifts a handle at the upper right; another holds the lower edge, both with natural skin and short nails, a dark knit cuff at one wrist.",
+        "setting": "A matte grey concrete surface, mostly in shadow.",
+        "camera": "50 mm at f/5.6 from above at about 45 degrees; the bag runs diagonally and is cropped at the left.",
+        "lighting": "One hard light from the upper left, about 5000 K; the handles throw long curved shadows over the lettering.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Lettering and logo as in Image 3, logo matching Image 2.",
+          "Canvas weave visible through the print.",
+          "Hands natural, five fingers each."
+        ],
+        "constraints": [
+          "No green.",
+          "No rings or watches.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 4.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K09_CATI-BILLBOARD",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A night street photograph looking up at a huge illuminated corner billboard on the roof of a low city building, both faces showing the Tr*** campaign in ultramarine.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the urban night scale: the wrap-around rooftop billboard seen from the corner so a narrow side face and a long front face are both visible, rooftop antennas and steel framing, a black sky, a tiled building below with small cluttered shop signs and a street lamp. Do not copy its artwork, its wording in any script, its face image or the blue-and-yellow scheme."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 4. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the long front face",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the long front face: ultramarine with a large darker dithered sphere, a very large white two-line headline running across it, small monospace labels and the white 3* logo at the top right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the narrow side face",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the narrow side face: ultramarine with the white 3* logo large at the top, a pale pixel hand cursor and one short word below it. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A backlit billboard wrapping the corner of a flat roof. The long face shows Image 3 and the narrow side face shows Image 4; a thin seam marks the corner. Antennas and a few cables rise behind it.",
+        "setting": "A three-storey building clad in dark tiles, with small shop signs at street level that are lit but blank or too blurred to read, and one street lamp glowing at the lower centre. The sky is black.",
+        "camera": "50 mm at f/4 from the street corner looking up, handheld night exposure with slight grain.",
+        "lighting": "One key: the billboard's own backlight, a strong ultramarine glow that spills onto the roof edge. The street lamp is a small warm point.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Both faces show their artwork complete, logos matching Image 2.",
+          "Perspective of the two faces is consistent with one corner.",
+          "Night sky stays black."
+        ],
+        "constraints": [
+          "No readable text on the shop signs below.",
+          "No yellow lettering.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 4.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K10_DERGI-OKUYAN",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A direct-flash snapshot of a person on a sofa holding an open magazine in front of their face, its ultramarine front cover filled by the Tr*** logo.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the snapshot feel: on-camera flash with a hard shadow on the pale wall, a person sitting on a grey sofa hiding their whole face behind an open magazine held with both hands, only dark hair visible above it, the back cover angled at the left and the front cover facing the camera. Do not copy its cover design, its wording, or the lime green."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 4. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the front cover",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the front cover: ultramarine, filled by the white 3* logo turned on its side, with a small black square icon at the top right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the back cover",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the back cover: pale grey with one black and ultramarine dithered illustration inside a rounded frame. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "An open perfect-bound magazine held up with both hands. The front cover, on the right and facing the camera, shows Image 3; the back cover, angled at the left, shows Image 4. The reader wears a dark navy knit jumper; only the top of their dark hair shows above the magazine, and the face is completely hidden.",
+        "setting": "A graphite bouclé sofa with one pale cushion, against a plain off-white wall.",
+        "camera": "35 mm at f/8, frontal at seated eye level; the magazine fills the centre of the frame.",
+        "lighting": "One direct on-camera flash, about 5600 K, giving crisp colour and a hard-edged shadow of the head and magazine on the wall just to the right.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Covers as in Image 3 and Image 4, logo matching Image 2.",
+          "The face is fully hidden behind the magazine.",
+          "Hands natural, five fingers each."
+        ],
+        "constraints": [
+          "No lime green.",
+          "No text on clothing or cushions.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 4.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K11_ISIK-HACMI",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A long-exposure photograph of a huge glowing box pavilion in a dark industrial hall, its pale lilac faces carrying the Tr*** logo and a short headline, with one blurred figure walking past.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the scale and the glow: a room-sized backlit volume seen from its corner in a black hall with ducts, thin vertical seams between its luminous panels, a pool of soft light on the polished concrete floor, one motion-blurred walker in front for scale. Do not copy its symbol, its wording, its serif type or the pink and lime colours."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 4. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the long face",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the long face: pale lilac, with a short headline in ultramarine at the left and a dithered cloud that darkens from ultramarine to black toward the right edge. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the short side face",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the short side face: pale lilac with the stacked 3* logo in ultramarine. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A rectangular pavilion about 4 m tall with walls of backlit stretched fabric in pale lilac #E3E4FC, divided by thin vertical seams. The short left face shows Image 4; the long face running away to the right shows Image 3. One person in dark clothes walks past the long face as a soft blur, clear of the headline.",
+        "setting": "A dark hall with a matte black ceiling, exposed ducts and a polished grey concrete floor that picks up the glow.",
+        "camera": "28 mm at f/8 on a tripod at eye level from the pavilion's left corner, about one second of exposure, verticals straight.",
+        "lighting": "One key: the pavilion's own even backlight, cool pale lilac, falling off quickly into the dark hall.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Both faces show their artwork, logo matching Image 2.",
+          "Panel seams are visible as thin lines.",
+          "The hall stays dark; the pavilion is the only light."
+        ],
+        "constraints": [
+          "No pink or lime.",
+          "The walker's face is not readable.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 4.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K12_KART-KILIF",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A close sunlit photograph of a staff access card half pulled out of a black leather card sleeve on the back of a phone, the card ultramarine with the Tr*** logo, the sleeve debossed with the same logo.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the objects and finish: a slim leather card sleeve fixed to the back of a dark phone, a chip card sliding out of it at an angle, hard warm sunlight, visible leather grain, edge paint and stitching, the phone's camera island catching a reflection, everything rotated and cropped close. Do not copy its brand, its symbol, the name on the card or the lime and green colours."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it blind-debossed into the leather card sleeve, tone on tone. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the access card",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the access card: ultramarine with the white 3* logo turned sideways along the right edge, a fan of thin white parallel lines dissolving into pale dither, and one tiny monospace line at the lower left. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A graphite-black phone lying face down, with a full-grain ink-black leather card sleeve on its back. A chip card slides halfway out toward the upper left and shows Image 3, with a gold contact chip. On the sleeve the stacked logo from Image 2 is blind-debossed, visible only by its pressed edges and the light on them.",
+        "setting": "A clear-anodised aluminium desk surface at the left and a graphite wool felt mat under the phone.",
+        "camera": "85 mm at f/5.6 from above at about 70 degrees, objects rotated about 30 degrees; the phone runs out of the frame at the top and right.",
+        "lighting": "One hard light from the upper left, about 4800 K, like sun through a window; a crisp shadow under the card's free edge.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Card artwork as in Image 3; debossed logo matches Image 2 exactly.",
+          "Leather grain, stitching and edge paint visible.",
+          "No person's name or card number anywhere."
+        ],
+        "constraints": [
+          "No lime or green.",
+          "No payment network marks.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K13_FUAR-LED",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A wide photograph of an exhibition hall between setup and opening: a long LED wall shows a giant ultramarine halftone wave and the Tr*** logo, while two silhouetted crew members walk past folding chairs and loose cables.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the setting and the mood: the vast truss-roofed hall with rows of small ceiling lights, the LED wall running nearly the whole width, a pool of its colour on the glossy floor, scattered folding chairs, a cable snaking over the floor, two walkers as pure black silhouettes at the right. Do not copy its brand, its wording or the yellow-green colour."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the LED wall",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the LED wall: black with a wide halftone band in ultramarine flowing across it like a wave, the white 3* logo large at the lower left and three small lines of text at the right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "An LED wall about three times wider than tall on a low black base. It shows Image 3 exactly. In front, six folding steel chairs stand unevenly and a black cable loops across the floor. Two crew members walk from right to left as black silhouettes; one carries a small cable drum.",
+        "setting": "A dark exhibition hall with a steel truss roof, small high-bay lights and a glossy dark epoxy floor.",
+        "camera": "28 mm at f/5.6 at eye level, slightly right of centre; the wall sits in the middle band and its ends just fit the frame.",
+        "lighting": "One key: the LED wall, washing the floor in ultramarine. The ceiling lights are distant points.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The artwork from Image 3 is complete, logo matching Image 2.",
+          "People are silhouettes without readable faces.",
+          "Floor reflection is ultramarine."
+        ],
+        "constraints": [
+          "No yellow or green light.",
+          "No sponsor banners.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K14_BETON-EKRAN",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A symmetrical photograph of a bare concrete room where one wide wall-mounted screen showing the Tr*** arc is the only colour, mirrored softly in the polished floor.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the room and the symmetry: raw concrete walls with formwork joints, two long linear lamps hanging overhead, the wide screen centred on the back wall, the polished floor carrying a soft reflection of the screen, black steel beams at the upper corners. Do not copy the screen content, the wording, or the large brand name laid over the lower part of the picture."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the wall screen",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the wall screen: black with one very large dithered ultramarine arc rising from the bottom, three short words at the top left and the white 3* logo at the lower right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A wide, thin-framed display about two units wide to one high, mounted on the back wall. It shows Image 3 exactly and completely. At the far right edge, the dark side of a server cabinet just enters the frame.",
+        "setting": "A concrete room with visible formwork joints, two suspended linear lamps, black steel beams and a polished concrete floor.",
+        "camera": "24 mm at f/8, centred and frontal, camera about 90 cm above the floor so the reflection fills the lower third; verticals straight.",
+        "lighting": "One key: the two linear lamps overhead, about 5500 K. The screen adds ultramarine that tints the floor in front of it.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Screen content as in Image 3, logo matching Image 2.",
+          "Everything except the screen is neutral grey.",
+          "The floor reflection is soft and blurred, not a mirror copy."
+        ],
+        "constraints": [
+          "No lettering laid over the photograph.",
+          "No people.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K15_KIRTASIYE-FLATLAY",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A studio flat-lay of the Tr*** stationery set arranged diagonally on a pale grey surface: a dark gradient cover in the middle, letterheads, a note card, two business cards and an ultramarine envelope.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the layout and print quality: pieces rotated about 35 degrees and tiled across the frame with even gaps, every piece cropped by the frame except the central cover, a thick stack of textured white sheets, a dark cover whose gradient glows at the centre, short crisp shadows. Do not copy its brand name, its asterisk symbol, its wording or filler text."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Images 3 to 7. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the cover",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the cover: black fading to ultramarine with one dithered three-dimensional ring object in the middle and three tiny white icons under it. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 4,
+            "role": "the finished artwork for the letterhead",
+            "use": "exact",
+            "keep": "Image 4 is the artwork for the letterhead: white with a block of small body text and a small ultramarine block at the top. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 5,
+            "role": "the finished artwork for the note card",
+            "use": "exact",
+            "keep": "Image 5 is the artwork for the note card: pale grey with a short black headline at the top, the black 3* logo at the lower left, a small ultramarine stepped icon at the top right and three small squares at the lower right. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 6,
+            "role": "the finished artwork for the two business cards, shown side by side in one image with a grey gap between them",
+            "use": "exact",
+            "keep": "Image 6 is the artwork for the two business cards, shown side by side in one image with a grey gap between them: on the left the ultramarine front with the white 3* logo and pale dither, on the right the black back with a small icon and tiny text. Use them as two separate cards. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          },
+          {
+            "image": 7,
+            "role": "the finished artwork for the envelope",
+            "use": "exact",
+            "keep": "Image 7 is the artwork for the envelope: ultramarine with the white 3* logo. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Central: a thick notebook with a matte laminated cover showing Image 3. Upper right: a stack of about forty textured sheets, the top one showing Image 4. Lower right: a card showing Image 5. Left: two business cards, overlapping slightly, showing Image 6. Lower left: an envelope showing Image 7.",
+        "setting": "A seamless matte pale grey #F3F4F6 surface.",
+        "camera": "85 mm at f/11 from above at about 75 degrees, everything rotated about 35 degrees; only the central cover is fully inside the frame.",
+        "lighting": "One medium-hard light from the upper left, about 5200 K; short crisp shadows to the lower right and visible edges on the paper stack.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Each piece shows its artwork unchanged, logos matching Image 2.",
+          "Paper texture and stack edges are visible.",
+          "Palette limited to ultramarine, black, white and pale grey."
+        ],
+        "constraints": [
+          "No filler Latin text beyond what the artwork contains.",
+          "No pens, clips or plants.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 7.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K16_HAREKET-PORTRE",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A studio photograph of a field engineer striding fast past the camera in profile, the face sharp and the arms and body streaked by motion, on an empty pale grey background that leaves room for a logo.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the technique: a waist-up profile against a plain pale grey background, shot with a slow shutter and a flash so the head is crisp while the arms and torso smear horizontally, soft clean light on skin and matte fabric. Do not copy the person, the glasses, the neon logo or the small interface labels; the photograph itself contains no graphics."
+          }
+        ],
+        "subject": "An adult engineer with short dark hair, seen in profile facing left, striding quickly. They wear a matte graphite work jacket with a stand collar and a small coil of ultramarine network cable over the far shoulder. The head and collar are sharp; the near arm, the cable and the back of the jacket dissolve into horizontal motion streaks. Natural skin texture, no retouched look.",
+        "setting": "A seamless pale grey #F3F4F6 studio background, completely empty.",
+        "camera": "85 mm at f/8, shutter about 1/8 s with rear-curtain flash, camera level with the shoulder. The head sits in the upper left third; the centre of the frame is jacket and blur, calm enough to carry an overlaid logo.",
+        "lighting": "One large soft flash from the front left, about 5600 K, plus the ambient light that draws the streaks.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The photograph contains no text, logo or graphic elements at all.",
+          "Face sharp, body motion-blurred.",
+          "The only colour accent is the ultramarine cable."
+        ],
+        "constraints": [
+          "No sports clothing, sunglasses or visor.",
+          "No resemblance to any real, known person.",
+          "No trace of the brand, wording, lettering or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K17_ARSIV-PLAKA",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A photograph made to look like a 1960s press print from a computing centre: two operators caught mid-gesture passing a large magnetic tape reel between tall tape-drive cabinets, in warm sepia with scratches and grain.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 only the archival quality and the energy: a warm sepia black-and-white print with heavy grain, scratches and dust, hard light, a frozen, slightly comic moment between two people, a low camera. Do not copy its people, their sport, their clothes, or the black title bars and lettering; the photograph contains no graphics."
+          }
+        ],
+        "subject": "Two operators in a 1960s machine room: one in a short-sleeved white shirt and narrow tie leaning back and laughing, the other in a lab coat stretching forward with a large reel of magnetic tape held out at arm's length, the loose tape end curling in the air between them. Faces are ordinary and partly turned away.",
+        "setting": "A row of tall tape-drive cabinets with round reels behind glass doors, a raised tile floor and a low ceiling with long fluorescent fittings. The upper 40 percent of the frame is mostly plain wall and cabinet tops, calm enough for title bars.",
+        "camera": "An older 50 mm lens look at f/5.6 from knee height, slightly tilted, the action in the lower two thirds of the frame.",
+        "lighting": "One hard bare flash from the camera's left, as in press photography of the period, with deep shadows behind the figures.",
+        "style": "An aged silver-gelatin press print: warm sepia tone, coarse grain, a few scratches, dust specks and one faint crease. No modern objects.",
+        "must_keep": [
+          "The photograph contains no text, labels or logos, including on the machines.",
+          "It reads as a real aged print, not a filter.",
+          "The top 40 percent stays calm."
+        ],
+        "constraints": [
+          "No resemblance to any real, known person.",
+          "No modern screens, laptops or LEDs.",
+          "No trace of the brand, wording, lettering or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K18_RAPOR-YIGINI",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A clean studio photograph of six identical thin Tr*** report booklets stacked and fanned out on a white surface, each showing an ultramarine pixel-pattern cover with a pale band carrying the logo.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the arrangement: six thin landscape booklets stacked and shifted so each one's right-hand band shows below the one above, the repeated logo making a rhythm down the fan, a white seamless background, soft top light, visible board thickness. Do not copy its pattern colours, its pixel lettering or its wording."
+          },
+          {
+            "image": 2,
+            "role": "the logo, as an identity check for the artwork",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. It already appears inside the artwork of Image 3. Wherever the logo appears there, its three shapes must match Image 2 exactly. Do not add the logo anywhere else in the scene. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the booklet cover",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the booklet cover: mostly a dense ultramarine pixel pattern like a circuit map, with a pale grey vertical band at the right edge carrying the black 3* logo turned sideways and a few tiny monospace lines. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "Six identical landscape booklets with stiff matte board covers. The top one shows all of Image 3; of the five beneath it, only the pale right-hand band with the sideways logo and the cover edge are visible, each shifted about 4 cm further right and down.",
+        "setting": "A white seamless studio surface with a soft horizon.",
+        "camera": "70 mm at f/11 from a low three-quarter angle; the stack is centred with open white around it.",
+        "lighting": "One soft light from above and slightly right, about 5600 K; a short soft shadow under the stack.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "Every visible band carries the logo exactly as in Image 2, same size and position on each copy.",
+          "All six covers are the same design.",
+          "Palette: ultramarine, black, pale grey, white."
+        ],
+        "constraints": [
+          "No green or pink.",
+          "No other objects.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K19_NATURMORT",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A quiet still-life photograph in one colour family: an ultramarine wall, a black steel side table with a few technical objects and a single chair, raked by window light, calm enough to carry a logo over the middle.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the idea and the light: wall, furniture and objects all in one colour family, a small table at the left and one chair at the right, a diagonal patch of window light on the wall, low-key and calm, the camera straight on. Do not copy its terracotta colour, its wooden furniture, vases or the white pixel lettering; the photograph contains no graphics."
+          }
+        ],
+        "subject": "At the left, a slim black powder-coated steel side table. On it: an old beige-grey CRT monitor shell with its screen dark, a small spool of ultramarine cable and a clear glass with water. At the right, one simple black steel chair with a perforated seat. Dust is visible on the monitor's top edge.",
+        "setting": "A matte wall painted ultramarine #2B2BE0 and a floor of grey sealed concrete. Nothing hangs on the wall.",
+        "camera": "50 mm at f/5.6, frontal, camera at table height; objects sit in the middle band, with plain wall above and floor below.",
+        "lighting": "One key: low window sun from the upper left, about 4000 K, laying a soft-edged diagonal patch across the wall and the table and leaving the right side in deep blue shadow.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The photograph contains no text, logos or screen content.",
+          "Wall is ultramarine; furniture is black steel; everything stays in a blue-to-black family.",
+          "Calm middle band for an overlaid logo."
+        ],
+        "constraints": [
+          "No terracotta, wood or rattan.",
+          "No plants or people.",
+          "No trace of the brand, wording, lettering or colours of Image 1."
+        ]
+      }
+    },
+    {
+      "id": "K20_MINE-ROZET",
+      "prompt": {
+        "task": "create a new photograph",
+        "intent": "A macro photograph of a round hard-enamel pin, ultramarine with the Tr*** logo in polished nickel, fixed to the pocket flap of a graphite cotton work jacket in warm side light.",
+        "references": [
+          {
+            "image": 1,
+            "role": "the reference scene: light, materials, realism and framing logic",
+            "use": "likeness",
+            "keep": "Take from Image 1 the object and the closeness: a small round hard-enamel pin with raised metal lines on a buttoned pocket flap, cotton twill with visible weave and top-stitching, a four-hole button at the right, warm low sun from the upper left, the pin's shadow on the cloth, a window reflection on the enamel. Do not copy its symbol, its gold metal or the green colours."
+          },
+          {
+            "image": 2,
+            "role": "the logo applied in the scene",
+            "use": "exact",
+            "keep": "Image 2 is the Tr*** logo: three solid shapes that read 3*, a numeral 3 with a flat top bar and a diagonal stroke, a ring, and a square arch. Use it made as raised polished nickel lines inside a round ultramarine enamel pin. Reproduce the three shapes exactly, with the same proportions and spacing. Do not redraw or restyle it and do not add letters, a registered mark or a tagline. The flat colour around it in Image 2 is only the image background."
+          },
+          {
+            "image": 3,
+            "role": "the finished artwork for the pin face",
+            "use": "exact",
+            "keep": "Image 3 is the artwork for the pin face: a round ultramarine badge with the white stacked 3* logo in the middle and a thin white ring at the rim; the black corners around the circle are only the image background. Show it on that surface exactly as it is, complete and uncropped, following the surface's perspective and lit by the scene. Same layout, letters, shapes and colours. Do not redraw, restyle or add anything to it."
+          }
+        ],
+        "subject": "A 25 mm round pin: glossy ultramarine #2B2BE0 hard enamel with raised polished nickel lines forming the artwork of Image 3, the logo matching Image 2, and a thin nickel rim. It sits on the flap of a chest pocket of a graphite cotton twill work jacket, slightly left of centre. A matte black four-hole button closes the flap at the right. One loose thread shows at a stitch.",
+        "setting": "Only the jacket: folds of twill fill the frame.",
+        "camera": "100 mm macro at f/5.6, about 40 degrees to the cloth; focus on the pin, the far folds soft.",
+        "lighting": "One low warm light from the upper left, about 4200 K; a soft shadow of the pin falls to the lower right and a small window reflection sits on the enamel.",
+        "style": "An honest, well-made photograph with real materials, small imperfections and fine grain. Not a 3D render, no plastic or over-polished look.",
+        "must_keep": [
+          "The logo in the pin matches Image 2 exactly.",
+          "Metal is silver-coloured nickel, enamel is ultramarine.",
+          "Twill weave and stitching readable."
+        ],
+        "constraints": [
+          "No gold and no green.",
+          "No embroidery or labels on the jacket.",
+          "No text, logos or symbols anywhere except those contained in Images 2 to 3.",
+          "No warped, missing or extra letters, and no trace of the brand, wording or colours of Image 1."
+        ]
+      }
+    }
+  ]
+}

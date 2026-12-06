@@ -1,0 +1,64 @@
+{
+  "id": "higgsfield-soul/apparel-on-body",
+  "model": "higgsfield-soul",
+  "title": "Apparel on a person (Soul ID)",
+  "description": "A character from a Soul ID wearing branded apparel. Re-apply the logo afterwards with a Nano Banana edit or composite it; logos on fabric are not reliable here.",
+  "format": "prose",
+  "tags": [
+    "apparel",
+    "people",
+    "merch"
+  ],
+  "settings": {
+    "model": "Soul Cinema",
+    "character": "your Soul ID",
+    "aspect_ratio": "3:4",
+    "quality": "2k",
+    "enhance": "off",
+    "reference_image": "none (it disables the prompt field)"
+  },
+  "variables": {
+    "character": {
+      "description": "Soul ID character name",
+      "example": "Mira"
+    },
+    "scene": {
+      "description": "Where they stand",
+      "example": "a quiet concrete courtyard"
+    },
+    "garment": {
+      "description": "Garment",
+      "example": "oversized hoodie"
+    },
+    "garment_colour": {
+      "description": "Garment colour",
+      "example": "ink black"
+    },
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "pose": {
+      "description": "One clause: pose and action",
+      "example": "She adjusts her sleeve while looking off-frame"
+    },
+    "emotion": {
+      "description": "Emotion cue",
+      "default": "calm, quietly confident",
+      "required": false
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6"
+    },
+    "shot_size": {
+      "description": "Shot size",
+      "default": "medium shot"
+    }
+  },
+  "template": "{{character}} stands in {{scene}}, wearing a {{garment_colour}} {{garment}} with the {{brand}} mark on the chest. {{pose}}, {{emotion}}. Soft directional light from a large window to the left, gentle falloff into the background. Palette built around {{hex_primary}} with {{hex_secondary}} accents in the environment. Framed as a {{shot_size}} at eye level, subject on the left third, clean space on the right."
+}

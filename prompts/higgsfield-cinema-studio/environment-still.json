@@ -1,0 +1,52 @@
+{
+  "id": "higgsfield-cinema-studio/environment-still",
+  "model": "higgsfield-cinema-studio",
+  "title": "Environment or out-of-home still",
+  "description": "A branded object or space in an environment with mood. Camera body, lens and colour preset are chosen in the UI, so the prompt does not repeat them. Keep posters or screens as a flat key colour and composite artwork later.",
+  "format": "prose",
+  "tags": [
+    "environment",
+    "ooh",
+    "still"
+  ],
+  "settings": {
+    "body": "DV Camcorder or Modern",
+    "lens": "Clean Sharp",
+    "aperture": "f/4 for objects and spaces, f/1.4 for people"
+  },
+  "variables": {
+    "scene": {
+      "description": "Scene setting",
+      "example": "A rain-soaked plaza at dusk"
+    },
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "object": {
+      "description": "Branded object or space",
+      "example": "kiosk"
+    },
+    "material": {
+      "description": "Material",
+      "example": "brushed aluminium"
+    },
+    "moment": {
+      "description": "One action or moment",
+      "example": "a cyclist passing in soft motion blur"
+    },
+    "light_source": {
+      "description": "Light source and direction",
+      "default": "the upper left"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6"
+    }
+  },
+  "template": "{{scene}}: a {{brand}} {{object}} made of {{material}} in the foreground, {{moment}}. Soft directional light from {{light_source}}, practical lights glowing in {{hex_secondary}}. Dominant colour {{hex_primary}} on the hero surface, neutral surroundings. Wide establishing frame, subject centred low, generous headroom."
+}

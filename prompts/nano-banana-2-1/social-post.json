@@ -1,0 +1,88 @@
+{
+  "id": "nano-banana-2-1/social-post",
+  "model": "nano-banana-2-1",
+  "title": "Social post background scene",
+  "description": "Batchable scene for social posts, with calm space reserved for headlines added later.",
+  "format": "json",
+  "tags": [
+    "social",
+    "batch"
+  ],
+  "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K"
+  },
+  "variables": {
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "finish": {
+      "description": "How the logo is applied: printed, embossed, debossed, foil-stamped, engraved",
+      "example": "blind-debossed"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6",
+      "required": false
+    },
+    "logo_ref": {
+      "description": "Short description of the logo file",
+      "example": "horizontal lockup, transparent PNG"
+    },
+    "material": {
+      "description": "Surface material the logo sits on",
+      "example": "600gsm uncoated card"
+    },
+    "post_subject": {
+      "description": "What the post shows",
+      "example": "a hand holding the product"
+    },
+    "scene": {
+      "description": "Where the scene takes place",
+      "example": "a sunlit studio desk"
+    }
+  },
+  "template": {
+    "task": "generate",
+    "references": [
+      {
+        "id": "Image 1",
+        "role": "logo artwork authority",
+        "lock": "exact"
+      },
+      {
+        "id": "Image 2",
+        "role": "approved anchor image for style continuity",
+        "lock": "style"
+      }
+    ],
+    "brand": {
+      "name": "{{brand}}",
+      "hex_primary": "{{hex_primary}}",
+      "hex_secondary": "{{hex_secondary}}"
+    },
+    "subject": "{{post_subject}}",
+    "scene": "{{scene}}",
+    "material": "{{material}}",
+    "placement": "subject in the lower 60%; top 40% calm for headline overlay added in your design tool",
+    "camera": {
+      "shot": "medium",
+      "angle": "eye level",
+      "lens": "50mm"
+    },
+    "lighting": "same as Image 2",
+    "color_grade": "dominant {{hex_primary}}, accent {{hex_secondary}}",
+    "composition": "portrait feed tile, consistent horizon across the set",
+    "text": [],
+    "keep_unchanged": [
+      "style of Image 2"
+    ],
+    "logo_lock": "Image 1 is the {{brand}} logo ({{logo_ref}}) and is the sole authority for the artwork. Reproduce it exactly as supplied: same silhouette, letterforms, openings, spacing, proportions and color {{hex_primary}}. Apply it only onto the {{material}} surface as if {{finish}}, following that surface's perspective, curvature, texture and lighting, integrated into the material itself.",
+    "output": "one photorealistic image; the only lettering is the logo and the quoted text[] items"
+  }
+}

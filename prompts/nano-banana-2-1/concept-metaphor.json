@@ -1,0 +1,71 @@
+{
+  "id": "nano-banana-2-1/concept-metaphor",
+  "model": "nano-banana-2-1",
+  "title": "Concept metaphor visual",
+  "description": "A single visual metaphor that explains a brand concept.",
+  "format": "json",
+  "tags": [
+    "concept",
+    "diagram",
+    "metaphor"
+  ],
+  "settings": {
+    "aspect_ratio": "2:3",
+    "resolution": "2K"
+  },
+  "variables": {
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "concept": {
+      "description": "The idea the image explains",
+      "example": "growth through small steps"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6",
+      "required": false
+    },
+    "material": {
+      "description": "Surface material the logo sits on",
+      "example": "600gsm uncoated card"
+    }
+  },
+  "template": {
+    "task": "generate",
+    "references": [
+      {
+        "id": "Image 1",
+        "role": "concept sketch or symbol construction from your design file",
+        "lock": "shape"
+      }
+    ],
+    "brand": {
+      "name": "{{brand}}",
+      "hex_primary": "{{hex_primary}}",
+      "hex_secondary": "{{hex_secondary}}"
+    },
+    "subject": "a single metaphor object for the concept ({{concept}})",
+    "scene": "dark seamless backdrop",
+    "material": "{{material}}",
+    "placement": "object centred",
+    "camera": {
+      "shot": "close-up",
+      "angle": "eye level",
+      "lens": "85mm"
+    },
+    "lighting": "one hard key from the side, deep falloff",
+    "color_grade": "near-black with a {{hex_primary}} glow",
+    "composition": "object in the lower two thirds, open space above",
+    "text": [],
+    "keep_unchanged": [
+      "shape from Image 1"
+    ],
+    "output": "one photorealistic image; the only lettering is the logo and the quoted text[] items"
+  }
+}

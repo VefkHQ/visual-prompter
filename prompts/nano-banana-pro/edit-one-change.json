@@ -1,0 +1,31 @@
+{
+  "id": "nano-banana-pro/edit-one-change",
+  "model": "nano-banana-pro",
+  "title": "Edit: change one element",
+  "description": "Iteration helper. Changes exactly one element of an existing image and keeps the rest. Pair with the drift fix for logo geometry.",
+  "format": "json",
+  "tags": [
+    "edit",
+    "iteration"
+  ],
+  "variables": {
+    "element": {
+      "description": "The element to change",
+      "example": "background wall"
+    },
+    "new": {
+      "description": "What it becomes",
+      "example": "warm off-white plaster"
+    },
+    "geometry_error": {
+      "description": "Observed mismatch to correct (optional)",
+      "required": false,
+      "example": "the logo's counter is closed"
+    }
+  },
+  "template": {
+    "task": "edit the image",
+    "instruction": "Using the provided image, change only the {{element}} to {{new}}. Keep everything else exactly the same, preserving the original style, lighting, and composition.",
+    "drift_fix": "Correct only this observed mismatch: {{geometry_error}}. Preserve everything else."
+  }
+}

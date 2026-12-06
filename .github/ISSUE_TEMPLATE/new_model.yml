@@ -1,0 +1,10 @@
+name: Model support
+description: Propose support for a new image or video model
+labels: [model]
+body:
+  - type: input
+    attributes: { label: Model name and vendor }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Prompting rules, description: Format, length limits, reference images. Links to official docs. }
+    validations: { required: true }

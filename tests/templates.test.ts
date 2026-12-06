@@ -1,0 +1,93 @@
+import { describe, expect, it } from "vitest";
+import { run } from "../src/cli.ts";
+import { MODELS } from "../src/models.ts";
+import { render } from "../src/render.ts";
+import { findPlaceholders, findTemplate, loadTemplates, validateTemplate } from "../src/template.ts";
+
+const templates = loadTemplates();
+
+describe("bundled templates", () => {
+  it("loads and validates every template", () => {
+    expect(templates.length).toBeGreaterThan(0);
+  });
+
+  it("covers every supported model", () => {
+    for (const m of MODELS) expect(templates.some((t) => t.model === m.id)).toBe(true);
+  });
+
+  it.each(templates.map((t) => [t.id, t] as const))("%s renders with its examples and defaults", (_id, t) => {
+    const vars: Record<string, string> = {};
+    for (const [name, spec] of Object.entries(t.variables)) {
+      if (!spec.default) vars[name] = spec.example ?? name;
+    }
+    const r = render(t, vars);
+    expect(r.text).not.toMatch(/\{\{/);
+    if (t.format === "json") expect(() => JSON.parse(r.text)).not.toThrow();
+  });
+});
+
+describe("validateTemplate", () => {
+  const base = {
+    id: "grok-imagine/x",
+    model: "grok-imagine",
+    title: "X",
+    description: "X",
+    format: "prose",
+    variables: { a: { description: "A" } },
+    template: "{{a}}",
+  };
+
+  it("accepts a valid template", () => {
+    expect(validateTemplate(base)).toEqual([]);
+  });
+
+  it("flags undeclared placeholders", () => {
+    expect(validateTemplate({ ...base, template: "{{a}} {{b}}" }).join()).toMatch(/\{\{b\}\}/);
+  });
+
+  it("flags unused variables", () => {
+    expect(validateTemplate({ ...base, variables: { ...base.variables, c: { description: "C" } } }).join()).toMatch(/never used/);
+  });
+
+  it("flags unknown models and mismatched ids", () => {
+    expect(validateTemplate({ ...base, model: "nope" }).join()).toMatch(/unknown model/);
+    expect(validateTemplate(base, "grok-imagine/y").join()).toMatch(/does not match/);
+  });
+
+  it("finds placeholders in nested bodies", () => {
+    expect([...findPlaceholders({ a: ["{{x}}", { b: "{{ y }}" }] })].sort()).toEqual(["x", "y"]);
+  });
+
+  it("suggests close ids when a template is missing", () => {
+    expect(() => findTemplate(templates, "mockup")).toThrow(/Did you mean/);
+  });
+});
+
+describe("cli", () => {
+  const capture = (args: string[]) => {
+    const out: string[] = [];
+    const err: string[] = [];
+    const code = run(args, (s) => out.push(s), (s) => err.push(s));
+    return { code, out: out.join("\n"), err: err.join("\n") };
+  };
+
+  it("prints help with no command", () => {
+    expect(capture([]).out).toMatch(/Usage/);
+  });
+
+  it("lists templates filtered by model", () => {
+    const r = capture(["list", "--model", "grok-imagine"]);
+    expect(r.out).toMatch(/grok-imagine\//);
+    expect(r.out).not.toMatch(/nano-banana/);
+  });
+
+  it("renders with --var and --json", () => {
+    const r = capture(["render", "nano-banana-pro/edit-one-change", "--var", "element=wall", "--var", "new=plaster", "--json"]);
+    const parsed = JSON.parse(r.out);
+    expect(parsed.text).toContain("change only the wall to plaster");
+  });
+
+  it("returns 1 for an unknown command", () => {
+    expect(capture(["nope"]).code).toBe(1);
+  });
+});

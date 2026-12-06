@@ -1,0 +1,90 @@
+{
+  "id": "nano-banana-pro/product-packaging",
+  "model": "nano-banana-pro",
+  "title": "Product, packaging or merch",
+  "description": "A single product, pack or merch item with the logo applied to its surface.",
+  "format": "json",
+  "tags": [
+    "product",
+    "packaging",
+    "merch"
+  ],
+  "settings": {
+    "aspect_ratio": "2:3",
+    "resolution": "2K"
+  },
+  "variables": {
+    "brand": {
+      "description": "Brand name",
+      "example": "Acme"
+    },
+    "finish": {
+      "description": "How the logo is applied: printed, embossed, debossed, foil-stamped, engraved",
+      "example": "blind-debossed"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    },
+    "hex_secondary": {
+      "description": "Secondary brand colour as HEX",
+      "example": "#F3F4F6",
+      "required": false
+    },
+    "logo_ref": {
+      "description": "Short description of the logo file",
+      "example": "horizontal lockup, transparent PNG"
+    },
+    "material": {
+      "description": "Surface material the logo sits on",
+      "example": "600gsm uncoated card"
+    },
+    "object": {
+      "description": "The hero object",
+      "example": "a matte ceramic mug"
+    },
+    "surface": {
+      "description": "Tabletop or ground surface",
+      "example": "pale travertine"
+    }
+  },
+  "template": {
+    "task": "generate",
+    "references": [
+      {
+        "id": "Image 1",
+        "role": "logo artwork authority",
+        "lock": "exact"
+      },
+      {
+        "id": "Image 2",
+        "role": "product shape / packaging dieline or garment reference",
+        "lock": "shape+material"
+      }
+    ],
+    "brand": {
+      "name": "{{brand}}",
+      "hex_primary": "{{hex_primary}}",
+      "hex_secondary": "{{hex_secondary}}"
+    },
+    "subject": "{{object}} (packaging, merch item or folded garment flat-lay)",
+    "scene": "on a seamless {{hex_primary}} colour field or a {{surface}}",
+    "material": "{{material}}",
+    "placement": "logo {{finish}} on the {{object}}, following folds and curvature",
+    "camera": {
+      "shot": "close-up",
+      "angle": "flat-lay 90° or 3/4",
+      "lens": "100mm macro feel"
+    },
+    "lighting": "soft overhead box light, gentle gradient shadow",
+    "color_grade": "dominant {{hex_primary}}, accent {{hex_secondary}}",
+    "composition": "object centred in a portrait frame, breathing room above",
+    "text": [],
+    "keep_unchanged": [
+      "logo geometry",
+      "product silhouette"
+    ],
+    "logo_lock": "Image 1 is the {{brand}} logo ({{logo_ref}}) and is the sole authority for the artwork. Reproduce it exactly as supplied: same silhouette, letterforms, openings, spacing, proportions and color {{hex_primary}}. Apply it only onto the {{material}} surface as if {{finish}}, following that surface's perspective, curvature, texture and lighting, integrated into the material itself.",
+    "output": "one photorealistic image; the only lettering is the logo and the quoted text[] items"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "visual-prompter",
+  "version": "0.1.0",
+  "description": "Template-based prompt generator and prompt library for image and video models (Nano Banana, Higgsfield, Grok Imagine).",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "visual-prompter": "dist/cli.js" },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "prompts"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "validate": "npm run build && node dist/cli.js validate"
+  },
+  "keywords": ["prompt", "prompt-engineering", "nano-banana", "gemini", "higgsfield", "grok-imagine", "image-generation", "mockup"],
+  "repository": { "type": "git", "url": "git+https://github.com/Bycorekci/visual-prompter.git" },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

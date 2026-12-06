@@ -1,0 +1,456 @@
+{
+  "brand": "Nu*****",
+  "sector": "Fintech / proprietary trading",
+  "status": "draft research",
+  "license": "All rights reserved. See ../README.md.",
+  "prompts": [
+    {
+      "id": "HERO-A",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Nu***** symbol artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "approved Cinema Studio draft (a) for mood",
+            "lock": "loose"
+          }
+        ],
+        "subject": "the Nu***** symbol as a thick extruded object, two wave fragments in frosted cornflower acrylic, lit from inside",
+        "scene": "an endless black studio void with a glossy black floor",
+        "material": "frosted acrylic with polished edges, soft internal glow in #7861FF",
+        "placement": "symbol stands upright on the floor, slightly turned, its reflection visible below",
+        "camera": {
+          "shot": "wide",
+          "angle": "low, eye level with the object",
+          "lens": "50mm"
+        },
+        "lighting": "single soft key from the upper left plus the object's own violet glow; everything else falls to black",
+        "color_grade": "pure black and deep greys; cornflower only on the object and its reflection",
+        "composition": "archetype C: one light event, object centred in the central 1.28:1 crop, empty lower-left kept for the wordmark composite",
+        "text": [],
+        "keep_unchanged": [
+          "symbol geometry",
+          "cornflower #7861FF"
+        ]
+      }
+    },
+    {
+      "id": "HERO-B",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Nu***** symbol artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "approved Cinema Studio draft (b) for mood",
+            "lock": "loose"
+          }
+        ],
+        "subject": "a trading event stage with one tall LED wall showing a cornflower wave gradient and the Nu***** symbol",
+        "scene": "a dark conference hall, rows of audience seen from behind as silhouettes",
+        "material": "LED panel grid visible up close, matte black stage floor",
+        "placement": "LED wall fills the upper two thirds, symbol centred on it",
+        "camera": {
+          "shot": "wide",
+          "angle": "from the back of the hall, slightly raised",
+          "lens": "35mm"
+        },
+        "lighting": "the LED wall is the only key; faint rim light on heads and shoulders",
+        "color_grade": "black and cool grey; cornflower only from the wall and its spill",
+        "composition": "vertical, wall centred, audience as a dark band along the bottom",
+        "text": [],
+        "keep_unchanged": [
+          "symbol geometry",
+          "cornflower #7861FF"
+        ]
+      }
+    },
+    {
+      "id": "HERO-C",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Nu***** symbol artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "approved Cinema Studio draft (c) for mood",
+            "lock": "loose"
+          }
+        ],
+        "subject": "a brushed aluminium card with the Nu***** symbol laser-engraved",
+        "scene": "aluminium-grey #9EA1AD seamless studio",
+        "material": "brushed aluminium, engraved symbol, thin cornflower edge where light catches",
+        "placement": "card leaning at an angle on a small black acrylic block",
+        "camera": {
+          "shot": "close-up",
+          "angle": "three-quarter, slightly above",
+          "lens": "100mm macro"
+        },
+        "lighting": "soft key from the upper left, a narrow cornflower strip light from the right grazing the card edge",
+        "color_grade": "monochrome greys; cornflower only on the edge highlight",
+        "composition": "card on the right third, open grey space on the left",
+        "text": [],
+        "keep_unchanged": [
+          "symbol geometry"
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "base_template": "NB-DIAGRAM",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "two separate wave fragments drawn as thin glowing lines, meeting to suggest the letter N",
+        "scene": "black field with a faint construction grid, circles and tangents in off-white hairlines",
+        "material": "light lines, no solid surfaces",
+        "placement": "waves centred, construction lines extending past them",
+        "camera": {
+          "shot": "flat orthographic",
+          "angle": "straight on",
+          "lens": "none"
+        },
+        "lighting": "self-lit lines only",
+        "color_grade": "waves in #7861FF, grid in #F3F3F3 at low opacity, black ground",
+        "composition": "vertical, waves in the upper half, empty lower half for the design tool caption",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "07A",
+      "base_template": "NB-TEXTURE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "layered flowing wave lines with faint technical indicator traces (candlestick ticks, moving-average curves)",
+        "scene": "a smooth cornflower gradient field",
+        "material": "soft gradient, crisp thin lines",
+        "placement": "waves sweep diagonally from lower left to upper right",
+        "camera": {
+          "shot": "flat",
+          "angle": "straight on",
+          "lens": "none"
+        },
+        "lighting": "even, no shadows",
+        "color_grade": "#7861FF to black gradient, lines in #F3F3F3 at 40-70% opacity",
+        "composition": "edge to edge, no focal object",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "07B",
+      "base_template": "NB-TEXTURE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a brushed aluminium surface with a fine laser-engraved wave line pattern",
+        "scene": "macro of the metal only",
+        "material": "brushed aluminium, engraved grooves",
+        "placement": "pattern runs diagonally across the frame",
+        "camera": {
+          "shot": "macro",
+          "angle": "low grazing angle",
+          "lens": "100mm macro"
+        },
+        "lighting": "grazing cornflower light from the right picks out the grooves",
+        "color_grade": "aluminium greys, cornflower only inside the grooves",
+        "composition": "edge to edge",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "08",
+      "base_template": "NB-MOCK-PRINT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Nu***** logo artwork authority",
+            "lock": "exact"
+          },
+          {
+            "id": "Image 2",
+            "role": "stationery artwork from design tool (card, letterhead, envelope)",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a stationery set: business cards in cornflower and black, letterhead, envelope, an aluminium card holder",
+        "scene": "off-white #F3F3F3 seamless table",
+        "material": "uncoated off-white paper, cornflower card stock, brushed aluminium",
+        "placement": "isometric grid layout, items aligned and evenly spaced",
+        "camera": {
+          "shot": "top-down flat-lay",
+          "angle": "90 degrees",
+          "lens": "50mm"
+        },
+        "lighting": "soft key from the upper left, short soft shadows to the lower right",
+        "color_grade": "off-white and greys; cornflower only on the cards",
+        "composition": "set slightly off-centre, generous margin for the folio",
+        "text": [],
+        "keep_unchanged": [
+          "logo geometry",
+          "cornflower #7861FF"
+        ]
+      }
+    },
+    {
+      "id": "09A",
+      "base_template": "NB-MOCK-DEVICE",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a phone held in one hand above a dark trading desk",
+        "scene": "out-of-focus monitors behind with indistinct grey chart lines, night",
+        "material": "black phone, matte black desk, cool skin tones",
+        "placement": "screen is a flat #00FF00 key area, edge to edge, for the real dashboard UI from design tool",
+        "camera": {
+          "shot": "close-up",
+          "angle": "over the shoulder",
+          "lens": "50mm, shallow depth of field"
+        },
+        "lighting": "soft key from the upper left, cornflower glow from the monitors as rim light, no glare on the screen",
+        "color_grade": "black and greys, cornflower only in the monitor glow",
+        "composition": "phone on the right third, screen parallel to the camera",
+        "text": [],
+        "keep_unchanged": [
+          "screen key area"
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "base_template": "NB-MOCK-OOH",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "billboard artwork from design tool (logo + approved line)",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a large lit billboard on the side of a dark office building",
+        "scene": "city at night, wet street below, a few blurred car lights",
+        "material": "backlit billboard face, concrete and glass building",
+        "placement": "billboard face shows Image 1 exactly, flat and undistorted",
+        "camera": {
+          "shot": "wide",
+          "angle": "low, from street level",
+          "lens": "35mm"
+        },
+        "lighting": "the billboard is the brightest source; cool sodium-free street light",
+        "color_grade": "black and blue-grey night; cornflower only on the billboard and its spill",
+        "composition": "billboard upper right, street leading in from lower left",
+        "text": [],
+        "keep_unchanged": [
+          "billboard artwork"
+        ]
+      }
+    },
+    {
+      "id": "11A",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Nu***** symbol artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "an off-white heavyweight hoodie with the symbol embroidered small on the chest",
+        "scene": "cornflower to black gradient seamless backdrop",
+        "material": "brushed cotton fleece, tonal off-white embroidery",
+        "placement": "hoodie on an invisible mannequin, front view",
+        "camera": {
+          "shot": "medium",
+          "angle": "eye level",
+          "lens": "85mm"
+        },
+        "lighting": "soft key from the upper left, gentle fold shadows",
+        "color_grade": "off-white garment against the cornflower field",
+        "composition": "garment centred, headroom for the folio",
+        "text": [],
+        "keep_unchanged": [
+          "symbol geometry"
+        ]
+      }
+    },
+    {
+      "id": "11B",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Nu***** symbol artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "a round die-cut sticker, cornflower with the off-white symbol, held between two fingers",
+        "scene": "off-white #F3F3F3 seamless",
+        "material": "matte vinyl sticker with a slight peel curl",
+        "placement": "sticker facing the camera, fingers from the lower right",
+        "camera": {
+          "shot": "macro close-up",
+          "angle": "straight on",
+          "lens": "100mm macro"
+        },
+        "lighting": "soft key from the upper left",
+        "color_grade": "neutral off-white and skin; cornflower only on the sticker",
+        "composition": "sticker in the upper third, hand entering from below",
+        "text": [],
+        "keep_unchanged": [
+          "symbol geometry",
+          "cornflower #7861FF"
+        ]
+      }
+    },
+    {
+      "id": "KIT-02",
+      "base_template": "SOUL-ONBODY",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a trader seen from behind at a multi-monitor desk, wearing a black hoodie with the symbol on the back",
+        "scene": "quiet office at night, monitors showing soft out-of-focus charts",
+        "material": "black cotton hoodie, matte desk, monitor bezels",
+        "placement": "trader on the left third, monitors filling the right",
+        "camera": {
+          "shot": "medium",
+          "angle": "behind, slightly above shoulder",
+          "lens": "35mm"
+        },
+        "lighting": "monitor glow in cornflower as the key, faint soft fill from the upper left",
+        "color_grade": "black and greys; cornflower only from the screens",
+        "composition": "back view, no face",
+        "text": [],
+        "keep_unchanged": []
+      }
+    },
+    {
+      "id": "EVENT-01",
+      "base_template": "NB-MOCK-HERO",
+      "prompt": {
+        "task": "generate",
+        "references": [
+          {
+            "id": "Image 1",
+            "role": "Nu***** symbol artwork authority",
+            "lock": "exact"
+          }
+        ],
+        "subject": "close-up of an LED wall corner showing part of the cornflower wave gradient and the symbol",
+        "scene": "dark stage edge, black truss",
+        "material": "LED pixel grid visible, black aluminium truss",
+        "placement": "wall fills most of the frame at an angle",
+        "camera": {
+          "shot": "close-up",
+          "angle": "oblique",
+          "lens": "85mm"
+        },
+        "lighting": "the wall is the only light",
+        "color_grade": "black with cornflower light",
+        "composition": "diagonal, wall from upper left to lower right",
+        "text": [],
+        "keep_unchanged": [
+          "symbol geometry"
+        ]
+      }
+    },
+    {
+      "id": "EVENT-02",
+      "base_template": "CINEMA-STILL",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a speaker silhouette on a wide stage in front of a long LED wall",
+        "scene": "trading event hall, audience in the dark foreground",
+        "material": "LED wall as a flat #00FF00 key area for the event artwork from design tool",
+        "placement": "speaker small, centred low; wall spans the frame",
+        "camera": {
+          "shot": "wide establishing",
+          "angle": "from the audience",
+          "lens": "set in UI"
+        },
+        "lighting": "stage wash in cornflower from above, audience in near darkness",
+        "color_grade": "black and cool greys; cornflower only on stage light",
+        "composition": "subject centred low, generous headroom",
+        "text": [],
+        "keep_unchanged": [
+          "wall key area"
+        ]
+      }
+    },
+    {
+      "id": "EVENT-03",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "an event lanyard with a cornflower strap and a blank off-white badge card",
+        "scene": "black seamless",
+        "material": "woven polyester strap, matte card, aluminium clip",
+        "placement": "badge lying flat, strap curling out of frame; badge face is a flat key for the design tool badge artwork",
+        "camera": {
+          "shot": "close-up",
+          "angle": "top-down",
+          "lens": "100mm macro"
+        },
+        "lighting": "soft key from the upper left",
+        "color_grade": "black; cornflower only on the strap",
+        "composition": "badge on the lower right, strap diagonal",
+        "text": [],
+        "keep_unchanged": [
+          "badge key area"
+        ]
+      }
+    },
+    {
+      "id": "KIT-03",
+      "base_template": "NB-PRODUCT",
+      "prompt": {
+        "task": "generate",
+        "references": [],
+        "subject": "a funded trader kit: a blank certificate, a black notebook, a brushed aluminium card",
+        "scene": "aluminium-grey #9EA1AD seamless",
+        "material": "heavy off-white paper, black linen notebook, brushed metal",
+        "placement": "items in a loose stack, certificate face is a flat key for the design tool artwork",
+        "camera": {
+          "shot": "top-down flat-lay",
+          "angle": "90 degrees",
+          "lens": "50mm"
+        },
+        "lighting": "soft key from the upper left",
+        "color_grade": "greys and off-white; cornflower only as a thin ribbon on the notebook",
+        "composition": "stack centred, even margins",
+        "text": [],
+        "keep_unchanged": [
+          "certificate key area"
+        ]
+      }
+    }
+  ]
+}

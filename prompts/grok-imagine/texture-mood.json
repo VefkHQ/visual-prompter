@@ -1,0 +1,35 @@
+{
+  "id": "grok-imagine/texture-mood",
+  "model": "grok-imagine",
+  "title": "Abstract texture mood",
+  "description": "Texture or material study for moodboards. No text, no logo.",
+  "format": "prose",
+  "tags": [
+    "texture",
+    "mood",
+    "abstract"
+  ],
+  "variables": {
+    "material": {
+      "description": "Material",
+      "example": "crumpled tracing paper"
+    },
+    "detail": {
+      "description": "Surface detail",
+      "example": "fine ridges catching the light"
+    },
+    "style": {
+      "description": "Art direction",
+      "default": "macro editorial photography, calm and tactile"
+    },
+    "light": {
+      "description": "Light",
+      "default": "Low raking light from the left with long soft shadows"
+    },
+    "hex_primary": {
+      "description": "Primary brand colour as HEX",
+      "example": "#2B2BE0"
+    }
+  },
+  "template": "A close-up study of {{material}} filling the whole frame. The surface shows {{detail}}, with subtle variation across the frame. The image reads as {{style}}. {{light}}. The palette stays tonal around {{hex_primary}} with soft neutral highlights. Square frame, texture edge to edge, no single focal point."
+}
