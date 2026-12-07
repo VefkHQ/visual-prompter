@@ -19,6 +19,8 @@ It started as a design studio's internal research on brand mockups and is now op
 | [`research/`](research) | Notes on each model, JSON vs prose, reference images and logos, iteration and QA |
 | [`examples/case-studies/`](examples/case-studies) | Draft prompt sets from real brand projects, masked. **© VEFK, for learning only, not MIT** |
 
+Sharing an image made with a bundled template? See the [gallery guidelines](docs/gallery.md).
+
 ## Supported models
 
 | Model id | Model | Format |
