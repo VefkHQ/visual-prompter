@@ -31,6 +31,24 @@ Sharing an image made with a bundled template? See the [gallery guidelines](docs
 | `higgsfield-cinema-studio` | Higgsfield Cinema Studio | prose |
 | `grok-imagine` | Grok Imagine (xAI) | prose |
 
+## Which model for which job?
+
+Start with one of these bundled templates. See the [full routing notes](research/models.md#b-routing-slot-to-model)
+for alternatives and jobs without a dedicated template.
+
+| Job | Model | Template ID |
+|---|---|---|
+| Cover or hero brand mockup | Nano Banana Pro | [`nano-banana-pro/mockup-hero`](prompts/nano-banana-pro/mockup-hero.json) |
+| Print or stationery flat-lay | Nano Banana Pro | [`nano-banana-pro/mockup-print`](prompts/nano-banana-pro/mockup-print.json) |
+| Packaging or a single product | Nano Banana Pro | [`nano-banana-pro/product-packaging`](prompts/nano-banana-pro/product-packaging.json) |
+| Billboard or street poster | Nano Banana Pro | [`nano-banana-pro/mockup-ooh`](prompts/nano-banana-pro/mockup-ooh.json) |
+| Device scene for a UI mockup | Nano Banana 2.1 | [`nano-banana-2-1/mockup-device`](prompts/nano-banana-2-1/mockup-device.json) |
+| Apparel on a person | Higgsfield Soul | [`higgsfield-soul/apparel-on-body`](prompts/higgsfield-soul/apparel-on-body.json) |
+| Abstract texture moodboard | Grok Imagine | [`grok-imagine/texture-mood`](prompts/grok-imagine/texture-mood.json) |
+| Atmospheric environment study | Higgsfield Cinema Studio | [`higgsfield-cinema-studio/environment-still`](prompts/higgsfield-cinema-studio/environment-still.json) |
+
+For exact logos, poster artwork or screen UI, composite the original artwork over the generated scene.
+
 ## Quick start
 
 Requires Node.js 22 or newer.
