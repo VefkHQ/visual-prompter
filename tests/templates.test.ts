@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -101,6 +101,21 @@ describe("cli", () => {
     const r = capture(["render", "nano-banana-pro/edit-one-change", "--var", "element=wall", "--var", "new=plaster", "--json"]);
     const parsed = JSON.parse(r.out);
     expect(parsed.text).toContain("change only the wall to plaster");
+  });
+
+  it("render --out writes the prompt to a file, not stdout", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "vp-")), "prompt.txt");
+    const r = capture(["render", "nano-banana-pro/edit-one-change", "--var", "element=wall", "--var", "new=plaster", "--out", file]);
+    expect(r.code).toBe(0);
+    expect(r.out).toBe("");
+    expect(r.err).toContain(`wrote ${file}`);
+    expect(readFileSync(file, "utf8")).toContain("change only the wall to plaster");
+  });
+
+  it("render --out with --json writes JSON to the file", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "vp-")), "prompt.json");
+    capture(["render", "nano-banana-pro/edit-one-change", "--var", "element=wall", "--var", "new=plaster", "--json", "--out", file]);
+    expect(JSON.parse(readFileSync(file, "utf8")).text).toContain("change only the wall to plaster");
   });
 
   it("validate reports every invalid template and exits 1", () => {
