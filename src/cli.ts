@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { readFileSync, realpathSync } from "node:fs";
+import { readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { MODELS } from "./models.ts";
@@ -20,6 +20,7 @@ Render options:
   --vars <file.json>  Read variables from a JSON object
   --flatten           Print JSON templates as labeled prose
   --json              Print { text, warnings, settings } as JSON
+  --out <file>        Write the prompt to a file instead of stdout
 
 Global options:
   --dir <path>        Template folder (default: bundled prompts/)
@@ -47,6 +48,7 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
       dir: { type: "string" },
       flatten: { type: "boolean" },
       json: { type: "boolean" },
+      out: { type: "string" },
       help: { type: "boolean", short: "h" },
     },
   });
@@ -99,11 +101,14 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
       const fromFile = values.vars ? (JSON.parse(readFileSync(values.vars, "utf8")) as Record<string, string>) : {};
       const vars = { ...fromFile, ...parseVarFlags(values.var ?? []) };
       const result = render(t, vars, { flatten: values.flatten });
+      const write = values.out ? (s: string) => writeFileSync(values.out as string, `${s}\n`) : out;
       if (values.json) {
-        out(JSON.stringify(result, null, 2));
+        write(JSON.stringify(result, null, 2));
+        if (values.out) err(`wrote ${values.out}`);
         return 0;
       }
-      out(result.text);
+      write(result.text);
+      if (values.out) err(`wrote ${values.out}`);
       for (const w of result.warnings) err(`warning: ${w}`);
       if (Object.keys(result.settings).length) {
         err(`\nSet in the UI: ${Object.entries(result.settings).map(([k, v]) => `${k}=${v}`).join(", ")}`);

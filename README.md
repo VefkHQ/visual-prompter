@@ -72,6 +72,7 @@ node dist/cli.js render nano-banana-pro/mockup-print \
 - `--vars vars.json` reads variables from a file.
 - `--flatten` prints a JSON template as labeled prose.
 - `--json` prints `{ text, warnings, settings }` for scripts.
+- `--out <file>` writes the prompt (or the `--json` output) to a file; warnings still go to stderr.
 - `settings` are things you choose in the tool's UI (aspect ratio, camera), not prompt text.
 
 ### As a library
