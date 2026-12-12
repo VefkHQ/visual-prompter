@@ -137,6 +137,7 @@ Thanks to everyone who has helped:
 - [@Divyanshgupta2580](https://github.com/Divyanshgupta2580): flatten tests for every JSON template (#37)
 - [@friedman-max](https://github.com/friedman-max): "Which model for which job?" table (#40)
 - [@suirindo](https://github.com/suirindo): gallery submission guidelines (#41)
+- [@hub-mayank](https://github.com/hub-mayank): warnings for invalid HEX colour variables (#44)
 
 ## Maintainers
 
