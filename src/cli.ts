@@ -2,6 +2,7 @@
 import { readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
+import { askMissing } from "./interactive.ts";
 import { MODELS } from "./models.ts";
 import { render } from "./render.ts";
 import { DEFAULT_PROMPTS_DIR, TemplateError, checkTemplates, findTemplate, loadTemplates, searchTemplates } from "./template.ts";
@@ -38,8 +39,8 @@ export function parseVarFlags(flags: string[]): Record<string, string> {
   return out;
 }
 
-export function run(argv: string[], out: (s: string) => void = console.log, err: (s: string) => void = console.error): number {
-  const { values, positionals } = parseArgs({
+function parseCli(argv: string[]) {
+  return parseArgs({
     args: argv,
     allowPositionals: true,
     options: {
@@ -53,6 +54,25 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
       help: { type: "boolean", short: "h" },
     },
   });
+}
+
+function givenVariables(values: { var?: string[]; vars?: string }): Record<string, string> {
+  const fromFile = values.vars ? (JSON.parse(readFileSync(values.vars, "utf8")) as Record<string, string>) : {};
+  return { ...fromFile, ...parseVarFlags(values.var ?? []) };
+}
+
+/** For `render` in a terminal: asks for missing variables and returns argv with the answers added as --var flags. */
+export async function withAnswers(argv: string[], ask: typeof askMissing = askMissing): Promise<string[]> {
+  const { values, positionals } = parseCli(argv);
+  const [cmd, id] = positionals;
+  if (cmd !== "render" || !id || values.help) return argv;
+  const t = findTemplate(loadTemplates(values.dir ?? DEFAULT_PROMPTS_DIR), id);
+  const answers = await ask(t, givenVariables(values));
+  return [...argv, ...Object.entries(answers).map(([name, value]) => `--var=${name}=${value}`)];
+}
+
+export function run(argv: string[], out: (s: string) => void = console.log, err: (s: string) => void = console.error): number {
+  const { values, positionals } = parseCli(argv);
   const [cmd, id] = positionals;
   if (values.help || !cmd) {
     out(HELP);
@@ -107,9 +127,7 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
     case "render": {
       if (!id) throw new TemplateError("render needs a template id");
       const t = findTemplate(loadTemplates(dir), id);
-      const fromFile = values.vars ? (JSON.parse(readFileSync(values.vars, "utf8")) as Record<string, string>) : {};
-      const vars = { ...fromFile, ...parseVarFlags(values.var ?? []) };
-      const result = render(t, vars, { flatten: values.flatten });
+      const result = render(t, givenVariables(values), { flatten: values.flatten });
       const write = values.out ? (s: string) => writeFileSync(values.out as string, `${s}\n`) : out;
       if (values.json) {
         write(JSON.stringify(result, null, 2));
@@ -134,7 +152,8 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
 const isMain = !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href;
 if (isMain) {
   try {
-    process.exitCode = run(process.argv.slice(2));
+    const argv = process.argv.slice(2);
+    process.exitCode = run(process.stdin.isTTY ? await withAnswers(argv) : argv);
   } catch (e) {
     console.error(`error: ${(e as Error).message}`);
     process.exitCode = 1;
