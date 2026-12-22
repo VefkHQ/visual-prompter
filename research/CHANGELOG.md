@@ -2,6 +2,10 @@
 
 Newest first. One line per added or changed research file. Model version in brackets.
 
+## 2026-12-22
+
+- Added GPT Image 2.5 section A10 to [models.md](models.md) [gpt-image-2.5-sunburst, gpt-image-2.5-flare]: sizes, quality levels, no published reference cap, Sunburst vs Flare, from OpenAI docs.
+
 ## 2026-12-06
 
 - Added [TEMPLATE.md](TEMPLATE.md) and contribution rules for research.
