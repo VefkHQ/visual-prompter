@@ -56,6 +56,14 @@ export const MODELS: readonly ModelInfo[] = [
     notes: "Environments and stills with mood. Body, lens and aperture are UI settings, not prompt text.",
   },
   {
+    id: "gpt-image",
+    name: "GPT Image 2.5",
+    vendor: "OpenAI",
+    kind: "image",
+    defaultFormat: "prose",
+    notes: "Typography-dense posters and precise local edits. Sunburst for edits, Flare for speed.",
+  },
+  {
     id: "grok-imagine",
     name: "Grok Imagine",
     vendor: "xAI",

@@ -29,6 +29,7 @@
         "nano-banana-2-1",
         "higgsfield-soul",
         "higgsfield-cinema-studio",
+        "gpt-image",
         "grok-imagine"
       ],
       "description": "Model id from src/models.ts. Must equal the first part of id."

@@ -29,6 +29,7 @@ Sharing an image made with a bundled template? See the [gallery guidelines](docs
 | `nano-banana-2-1` | Nano Banana 2.1 (Google) | JSON |
 | `higgsfield-soul` | Higgsfield Soul / Soul Cinema | prose |
 | `higgsfield-cinema-studio` | Higgsfield Cinema Studio | prose |
+| `gpt-image` | GPT Image 2.5 (OpenAI) | prose |
 | `grok-imagine` | Grok Imagine (xAI) | prose |
 
 ## Which model for which job?
@@ -45,6 +46,7 @@ for alternatives and jobs without a dedicated template.
 | Device scene for a UI mockup | Nano Banana 2.1 | [`nano-banana-2-1/mockup-device`](prompts/nano-banana-2-1/mockup-device.json) |
 | Apparel on a person | Higgsfield Soul | [`higgsfield-soul/apparel-on-body`](prompts/higgsfield-soul/apparel-on-body.json) |
 | Abstract texture moodboard | Grok Imagine | [`grok-imagine/texture-mood`](prompts/grok-imagine/texture-mood.json) |
+| Typography-led poster | GPT Image 2.5 | [`gpt-image/typographic-poster`](prompts/gpt-image/typographic-poster.json) |
 | Atmospheric environment study | Higgsfield Cinema Studio | [`higgsfield-cinema-studio/environment-still`](prompts/higgsfield-cinema-studio/environment-still.json) |
 
 For exact logos, poster artwork or screen UI, composite the original artwork over the generated scene.

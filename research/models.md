@@ -1,7 +1,7 @@
 ---
-last_updated: 2026-12-06
+last_updated: 2026-12-22
 evidence_as_of: 2026-10-27
-models: "Nano Banana Pro (gemini-3-pro-image); Nano Banana 2.1 (gemini-nano-banana-2.1); Higgsfield Soul 2.0 / Soul Cinema; Higgsfield Cinema Studio 4.0; Grok Imagine Image 2.0"
+models: "Nano Banana Pro (gemini-3-pro-image); Nano Banana 2.1 (gemini-nano-banana-2.1); Higgsfield Soul 2.0 / Soul Cinema; Higgsfield Cinema Studio 4.0; Grok Imagine Image 2.0; GPT Image 2.5 (gpt-image-2.5-sunburst, gpt-image-2.5-flare)"
 status: reviewed
 ---
 
@@ -201,12 +201,46 @@ Weaknesses: no published reference-fidelity specs, no official prompting guide, 
 
 ### A9. Other models (when they win)
 
-- GPT Image 2.5 Sunburst / Flare: typography-dense posters and precise local edits. Sunburst is the default for edits; Flare is the fast variant. Sources: https://developers.openai.com/api/docs/models/gpt-image-2.5-flare ; unite.ai link above.
+- GPT Image 2.5 Sunburst / Flare: typography-dense posters and precise local edits. Sunburst is the default for edits; Flare is the fast variant. Details in A10. Sources: https://developers.openai.com/api/docs/models/gpt-image-2.5-flare ; unite.ai link above.
 - Ideogram 4.5 / Ideogram Vector: poster typography, text replacement, transparent PNG and SVG; 4.5 takes style from 4 references. Sources: https://en.wikipedia.org/wiki/Ideogram_(text-to-image_model) ; Higgsfield changelog.
 - Recraft V4.1 Vector: vector patterns and icon sets in locked brand colors via `rgb_colors`. Source: https://openrouter.ai/recraft/recraft-v4.1-vector
 - FLUX.2 (FLUX 3 [unverified]): HEX color matching across up to 10 references. Source: https://www.together.ai/blog/flux-2-multi-reference-image-generation-now-available-on-together-ai
 - Seedream 5.0 Pro: multilingual text (CJK) and 10–14 references; weaker English text; output capped at 2K. Source: https://www.heyuan110.com/posts/ai/2026-07-09-seedream-5-pro/
 - Midjourney V8.1: abstract and mood backgrounds; weak on logo fidelity; Omni Reference still runs on V7. Source: https://docs.midjourney.com/docs/models
+
+### A10. GPT Image 2.5 (`gpt-image-2.5-sunburst`, `gpt-image-2.5-flare`)
+
+Checked 2026-12-22 against OpenAI's developer docs (no image generation was run for this note). Image guide: https://developers.openai.com/api/docs/guides/image-generation ; prompting guide: https://developers.openai.com/api/docs/guides/image-prompting ; model pages: https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst and https://developers.openai.com/api/docs/models/gpt-image-2.5-flare
+
+Sizes (image guide, "Size and quality options")
+- Recommended: `1024x1024`, `1536x1024`, `1024x1536`. `size` also accepts `auto`.
+- Custom `WIDTHxHEIGHT` (example `1536x864`): both edges multiples of 16, aspect ratio between 1:3 and 3:1, no edge above 3840 px, total pixels between 655,360 and 8,294,400. For GPT-Image-2.5, anything above `2560x1440` is called experimental.
+- The template's `1024x1536` is one of the recommended sizes.
+
+Quality
+- `low`, `medium`, `high`, `xhigh`, `max`, `auto`; both models default to `auto`. Earlier GPT Image models stop at `high`. Source: image guide, same section; model pages list the same levels.
+- Prompting guide: "Compare medium or high quality for small text, dense information, or multiple fonts." The template's `high` is within that advice; `xhigh`/`max` are untested here.
+
+Reference images
+- Not published. Neither the model pages nor the guides state a maximum number of input images; the guide only shows a four-image example. Some third-party search snippets claim 16 [third-party, unverified, pages not read]; the only 16 in the official guide is a pixel limit for markup edits (16,777,216 pixels), not an image count. This matches leaving `maxReferences` unset in `src/models.ts`.
+- Other documented edit facts: masks apply to the first image; with markup, the first image is edited and later images serve as references.
+
+Sunburst vs Flare
+- Sunburst: "base model, optimized for quality, with higher image quality than GPT-Image-2"; the model page calls it "our most capable model" for "workflows where editing precision matters most".
+- Flare: "small model, optimized for speed, with image quality comparable to GPT-Image-2"; the model page calls it "our fastest model" for everyday generation.
+- Same token prices on both pages (image output $30 per 1M tokens, $15 batch), same quality levels and endpoints (`/v1/images/generations`, `/v1/images/edits`). OpenAI gives no per-image price and no measured speed gap, and says results depend on your workload. Source: prompting guide, GPT-Image-2.5 overview; model pages.
+
+Text
+- Prompting guide: put required wording in quotes, describe its position and typography, spell unusual words letter by letter if needed, ask for no extra text, then check spelling and legibility. The template follows this.
+- Image guide, Limitations: "Although significantly improved, the model can still struggle with precise text placement and clarity." No accuracy figure is published.
+
+Other
+- Transparent backgrounds: `background: "transparent"` with `png` or `webp` output.
+- Snapshots are dated 2026-09-08 (`gpt-image-2.5-sunburst-2026-09-08`, `gpt-image-2.5-flare-2026-09-08`). The model pages do not label this as a release date, so the "Released 2026-09-08" entry in section 0 rests on the snapshot date only [unverified].
+- GPT-Image-2.6 now exists. The current prompting guide is written for 2.6 (adds `complexity`, markup edits, SVG/GIF output) and says to test the matching 2.6 model when migrating from 2.5. The `complexity` parameter is documented for 2.6; this note does not claim it for 2.5.
+- Organization verification may be required for the API: https://help.openai.com/en/articles/10910291-api-organization-verification
+
+Not found in official sources: a text-accuracy benchmark, a reference image cap, a speed multiplier between Flare and Sunburst, a per-image price, any 2.5 launch announcement or system card.
 
 ## B. Routing: slot to model
 
@@ -368,3 +402,4 @@ Practical rule: use paid tiers for client work. That removes the Higgsfield wate
 11. Soul preset count (20+ vs 33) and Soul Cinema credit cost: third-party only.
 12. FLUX 3 Image specs: thinly sourced.
 13. Behance FAQ wording: search snippet only.
+14. GPT Image 2.5 reference image cap: not published by OpenAI; third-party "16" unconfirmed. Text accuracy and Sunburst vs Flare speed gap: no official numbers.

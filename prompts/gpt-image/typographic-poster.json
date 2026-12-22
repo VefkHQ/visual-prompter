@@ -1,0 +1,52 @@
+{
+  "id": "gpt-image/typographic-poster",
+  "model": "gpt-image",
+  "title": "Typographic event poster",
+  "description": "A poster carried by large type, with a headline, a detail line and one graphic element.",
+  "format": "prose",
+  "tags": [
+    "poster",
+    "typography",
+    "print"
+  ],
+  "settings": {
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1536",
+    "quality": "high"
+  },
+  "variables": {
+    "headline": {
+      "description": "Exact headline, 1–5 words",
+      "example": "Night Shift"
+    },
+    "detail_line": {
+      "description": "Exact second line, such as date and place",
+      "example": "12 March, Hall B"
+    },
+    "type_style": {
+      "description": "Lettering style, described without naming a font",
+      "example": "heavy condensed sans-serif capitals"
+    },
+    "graphic": {
+      "description": "The one graphic element",
+      "example": "a single oversized circle cropped by the right edge"
+    },
+    "hex_background": {
+      "description": "Background colour as HEX",
+      "example": "#F3F0E8"
+    },
+    "hex_primary": {
+      "description": "Colour of the type as HEX",
+      "example": "#1A1A1A"
+    },
+    "hex_accent": {
+      "description": "Colour of the graphic element as HEX",
+      "example": "#FF4B2B"
+    },
+    "texture": {
+      "description": "Print finish",
+      "default": "fine paper grain with slight ink spread"
+    }
+  },
+  "template": "A flat, front-facing portrait poster that fills the whole frame. The headline reads exactly \"{{headline}}\" in {{type_style}}, set very large, left-aligned and stacked over the upper two thirds. Below it, one much smaller line reads exactly \"{{detail_line}}\", aligned to the same left edge. The only graphic is {{graphic}}, in solid {{hex_accent}}, placed so that every letter stays readable. The background is an even {{hex_background}} and all type is {{hex_primary}}. Wide, equal margins on every side. The print finish is {{texture}}. The headline and the detail line are the only text; no logos, no extra lettering, no frame and no wall behind the poster."
+}
