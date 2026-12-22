@@ -59,4 +59,8 @@ Rules:
 - One topic per PR. Link the issue (`Closes #12`).
 - Describe what changed and how you checked it.
 
+## Releasing
+
+Maintainers publish to npm by pushing a `v*.*.*` tag; see [docs/releasing.md](docs/releasing.md).
+
 By contributing you agree that your contribution is licensed under the MIT license.
