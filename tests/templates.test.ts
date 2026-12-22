@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { run } from "../src/cli.ts";
 import { MODELS } from "../src/models.ts";
 import { render } from "../src/render.ts";
-import { findPlaceholders, findTemplate, loadTemplates, validateTemplate } from "../src/template.ts";
+import { findPlaceholders, findTemplate, loadTemplates, searchTemplates, validateTemplate } from "../src/template.ts";
 
 const templates = loadTemplates();
 
@@ -79,6 +79,28 @@ describe("validateTemplate", () => {
   });
 });
 
+describe("searchTemplates", () => {
+  it("matches id, title, description and tags, ignoring case", () => {
+    const [t] = templates;
+    expect(searchTemplates(templates, t.id.toUpperCase()).map((x) => x.id)).toContain(t.id);
+    expect(searchTemplates(templates, t.title.toLowerCase()).map((x) => x.id)).toContain(t.id);
+    const tagged = templates.find((x) => x.tags?.length);
+    if (tagged) expect(searchTemplates(templates, tagged.tags![0].toUpperCase()).map((x) => x.id)).toContain(tagged.id);
+  });
+
+  it("matches only what contains the word", () => {
+    const hits = searchTemplates(templates, "mockup");
+    expect(hits.length).toBeGreaterThan(0);
+    expect(hits.length).toBeLessThan(templates.length);
+  });
+
+  it("returns nothing for a blank or unknown word", () => {
+    expect(searchTemplates(templates, "")).toEqual([]);
+    expect(searchTemplates(templates, "   ")).toEqual([]);
+    expect(searchTemplates(templates, "zzz-no-such-template")).toEqual([]);
+  });
+});
+
 describe("cli", () => {
   const capture = (args: string[]) => {
     const out: string[] = [];
@@ -95,6 +117,25 @@ describe("cli", () => {
     const r = capture(["list", "--model", "grok-imagine"]);
     expect(r.out).toMatch(/grok-imagine\//);
     expect(r.out).not.toMatch(/nano-banana/);
+  });
+
+  it("search lists matching templates", () => {
+    const r = capture(["search", "MOCKUP"]);
+    expect(r.code).toBe(0);
+    expect(r.out).toMatch(/mockup/i);
+    expect(r.err).toBe("");
+  });
+
+  it("search says so when nothing matches", () => {
+    const r = capture(["search", "zzz-no-such-template"]);
+    expect(r.code).toBe(0);
+    expect(r.out).toBe("");
+    expect(r.err).toContain('no templates match "zzz-no-such-template"');
+  });
+
+  it("search without a word is an error and help lists the command", () => {
+    expect(() => capture(["search"])).toThrow(/search needs a word/);
+    expect(capture([]).out).toMatch(/search <word>/);
   });
 
   it("renders with --var and --json", () => {
