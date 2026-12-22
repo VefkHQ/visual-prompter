@@ -4,7 +4,7 @@ import { PLACEHOLDER, TemplateError, type Template, type TemplateBody } from "./
 export interface RenderResult {
   /** The prompt, ready to paste. JSON templates render as pretty-printed JSON. */
   text: string;
-  /** Non-fatal notes: unknown variables, word count outside the model's range. */
+  /** Non-fatal notes: unknown variables, word count outside the model's range, too many reference images. */
   warnings: string[];
   /** UI settings to choose by hand in the tool (aspect ratio, camera, …). */
   settings: Record<string, string>;
@@ -98,6 +98,12 @@ export function countWords(text: string): number {
   return text.split(/\s+/).filter(Boolean).length;
 }
 
+/** Counts the entries of a JSON template's top-level `references` list; 0 when there is none. */
+export function countReferences(body: TemplateBody): number {
+  if (!body || typeof body !== "object" || Array.isArray(body)) return 0;
+  return Array.isArray(body.references) ? body.references.length : 0;
+}
+
 export function render(t: Template, given: Record<string, string> = {}, opts: RenderOptions = {}): RenderResult {
   const warnings: string[] = [];
   for (const name of Object.keys(given)) {
@@ -120,6 +126,12 @@ export function render(t: Template, given: Record<string, string> = {}, opts: Re
     const n = countWords(text);
     const [min, max] = model.wordRange;
     if (n < min || n > max) warnings.push(`${n} words; ${model.name} works best with ${min}–${max}`);
+  }
+  if (model?.maxReferences !== undefined) {
+    const n = countReferences(filled);
+    if (n > model.maxReferences) {
+      warnings.push(`${n} reference images; ${model.name} accepts at most ${model.maxReferences}`);
+    }
   }
   return { text, warnings, settings: { ...(t.settings ?? {}) } };
 }
