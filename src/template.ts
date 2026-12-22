@@ -13,6 +13,8 @@ export interface VariableSpec {
 export type TemplateBody = string | { [key: string]: TemplateBody } | TemplateBody[] | number | boolean | null;
 
 export interface Template {
+  /** Optional path to schema/template.schema.json, so editors can autocomplete. Ignored when rendering. */
+  $schema?: string;
   /** `<model>/<name>`, matching the file path under prompts/. */
   id: string;
   model: string;

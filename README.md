@@ -110,6 +110,7 @@ A template is one JSON file at `prompts/<model>/<name>.json`:
 - Placeholders are `{{lower_snake_case}}` and must be declared in `variables`.
 - A variable is required unless it has a `default` or `"required": false`.
 - `format: "json"` templates have an object as `template`. `prose` templates have a string.
+- For autocomplete in your editor, add `"$schema": "../../schema/template.schema.json"` as the first key.
 - Run `npm test` before opening a PR. It renders every template with its examples.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full checklist.
