@@ -2,6 +2,7 @@
 import { readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
+import { copyToClipboard } from "./clipboard.ts";
 import { askMissing } from "./interactive.ts";
 import { MODELS } from "./models.ts";
 import { render } from "./render.ts";
@@ -23,6 +24,7 @@ Render options:
   --flatten           Print JSON templates as labeled prose
   --json              Print { text, warnings, settings } as JSON
   --out <file>        Write the prompt to a file instead of stdout
+  --copy              Also copy the prompt to the clipboard
 
 Global options:
   --dir <path>        Template folder (default: bundled prompts/)
@@ -51,6 +53,7 @@ function parseCli(argv: string[]) {
       flatten: { type: "boolean" },
       json: { type: "boolean" },
       out: { type: "string" },
+      copy: { type: "boolean" },
       help: { type: "boolean", short: "h" },
     },
   });
@@ -71,7 +74,7 @@ export async function withAnswers(argv: string[], ask: typeof askMissing = askMi
   return [...argv, ...Object.entries(answers).map(([name, value]) => `--var=${name}=${value}`)];
 }
 
-export function run(argv: string[], out: (s: string) => void = console.log, err: (s: string) => void = console.error): number {
+export function run(argv: string[], out: (s: string) => void = console.log, err: (s: string) => void = console.error, copy: (text: string) => boolean = copyToClipboard): number {
   const { values, positionals } = parseCli(argv);
   const [cmd, id] = positionals;
   if (values.help || !cmd) {
@@ -129,6 +132,7 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
       const t = findTemplate(loadTemplates(dir), id);
       const result = render(t, givenVariables(values), { flatten: values.flatten });
       const write = values.out ? (s: string) => writeFileSync(values.out as string, `${s}\n`) : out;
+      if (values.copy) err(copy(result.text) ? "copied to clipboard" : "note: no clipboard tool found, prompt not copied");
       if (values.json) {
         write(JSON.stringify(result, null, 2));
         if (values.out) err(`wrote ${values.out}`);

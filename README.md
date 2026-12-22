@@ -75,6 +75,7 @@ node dist/cli.js render nano-banana-pro/mockup-print \
 - `--flatten` prints a JSON template as labeled prose.
 - `--json` prints `{ text, warnings, settings }` for scripts.
 - `--out <file>` writes the prompt (or the `--json` output) to a file; warnings still go to stderr.
+- `--copy` also copies the prompt to the clipboard (`pbcopy` on macOS, `clip` on Windows, `wl-copy` or `xclip` on Linux).
 - `settings` are things you choose in the tool's UI (aspect ratio, camera), not prompt text.
 
 ### As a library
