@@ -69,6 +69,7 @@ node dist/cli.js render nano-banana-pro/mockup-print \
   --var tagline="Built to last" --var logo_ref="horizontal lockup, transparent PNG"
 ```
 
+- In a terminal, `render` asks for required variables you did not pass. In scripts and pipes it still fails with an error.
 - `--vars vars.json` reads variables from a file.
 - `--flatten` prints a JSON template as labeled prose.
 - `--json` prints `{ text, warnings, settings }` for scripts.
