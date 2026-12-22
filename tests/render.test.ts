@@ -89,6 +89,35 @@ describe("render", () => {
   });
 });
 
+describe("reference limit warning", () => {
+  const withReferences = (model: string, count: number): Template => ({
+    ...json,
+    id: `${model}/test`,
+    model,
+    template: { subject: "{{brand}} poster", references: Array.from({ length: count }, (_, i) => `ref-${i + 1}.png`) },
+  });
+  const limitWarnings = (t: Template) => render(t, { brand: "Acme" }).warnings.filter((w) => /reference images/.test(w));
+
+  it("does not warn when there are no references", () => {
+    expect(limitWarnings(json)).toEqual([]);
+    expect(limitWarnings(withReferences("nano-banana-pro", 0))).toEqual([]);
+  });
+
+  it("does not warn at exactly the model's limit", () => {
+    expect(limitWarnings(withReferences("nano-banana-pro", 14))).toEqual([]);
+  });
+
+  it("warns when there is one more reference than the limit", () => {
+    expect(limitWarnings(withReferences("nano-banana-pro", 15))).toEqual([
+      "15 reference images; Nano Banana Pro accepts at most 14",
+    ]);
+  });
+
+  it("does not warn for a model without a known limit", () => {
+    expect(limitWarnings(withReferences("higgsfield-soul", 30))).toEqual([]);
+  });
+});
+
 describe("helpers", () => {
   it("tidy removes stray punctuation from empty values", () => {
     expect(tidy("a mug ,  under light , .")).toBe("a mug, under light.");
