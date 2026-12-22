@@ -1,0 +1,140 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "visual-prompter template",
+  "description": "One prompt template, stored at prompts/<model>/<name>.json.",
+  "type": "object",
+  "required": [
+    "id",
+    "model",
+    "title",
+    "description",
+    "format",
+    "variables",
+    "template"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Path or URL of this schema, for editor autocomplete."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+/[a-z0-9-]+$",
+      "description": "<model>/<name>, matching the file path under prompts/."
+    },
+    "model": {
+      "enum": [
+        "nano-banana-pro",
+        "nano-banana-2-1",
+        "higgsfield-soul",
+        "higgsfield-cinema-studio",
+        "grok-imagine"
+      ],
+      "description": "Model id from src/models.ts. Must equal the first part of id."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short name shown by `list`."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "One sentence on what the template is for."
+    },
+    "format": {
+      "enum": [
+        "json",
+        "prose"
+      ],
+      "description": "json: template is an object. prose: template is a string."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "description": "Words that describe the job, e.g. mockup, print."
+    },
+    "settings": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Choices made in the tool's UI, such as aspect_ratio. Shown to the user, never sent as prompt text."
+    },
+    "variables": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/definitions/variable"
+      },
+      "description": "Every {{placeholder}} used in template, keyed by its lower_snake_case name."
+    },
+    "template": {
+      "type": [
+        "string",
+        "object"
+      ],
+      "description": "The prompt body. Use {{lower_snake_case}} placeholders."
+    }
+  },
+  "if": {
+    "properties": {
+      "format": {
+        "const": "prose"
+      }
+    },
+    "required": [
+      "format"
+    ]
+  },
+  "then": {
+    "properties": {
+      "template": {
+        "type": "string"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "template": {
+        "type": "object"
+      }
+    }
+  },
+  "definitions": {
+    "variable": {
+      "type": "object",
+      "required": [
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What to put here, shown by `show`."
+        },
+        "required": {
+          "type": "boolean",
+          "default": true,
+          "description": "Set to false for an optional variable. A variable with a default never has to be given."
+        },
+        "default": {
+          "type": "string",
+          "description": "Used when no value is given."
+        },
+        "example": {
+          "type": "string",
+          "description": "Sample value. The test suite renders the template with it."
+        }
+      }
+    }
+  }
+}
