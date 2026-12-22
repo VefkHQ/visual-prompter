@@ -4,12 +4,13 @@ import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { MODELS } from "./models.ts";
 import { render } from "./render.ts";
-import { DEFAULT_PROMPTS_DIR, TemplateError, checkTemplates, findTemplate, loadTemplates } from "./template.ts";
+import { DEFAULT_PROMPTS_DIR, TemplateError, checkTemplates, findTemplate, loadTemplates, searchTemplates } from "./template.ts";
 
 const HELP = `visual-prompter — prompts for image and video models from templates
 
 Usage:
   visual-prompter list [--model <id>]           List templates
+  visual-prompter search <word>                  Find templates by id, title, description or tag
   visual-prompter models                         List supported models
   visual-prompter show <template-id>             Show a template's variables and settings
   visual-prompter render <template-id> [options] Fill a template and print the prompt
@@ -67,6 +68,14 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
       const templates = loadTemplates(dir).filter((t) => !values.model || t.model === values.model);
       for (const t of templates) out(`${t.id.padEnd(44)} ${t.title}`);
       if (!templates.length) err("no templates found");
+      return 0;
+    }
+    case "search": {
+      const word = positionals.slice(1).join(" ");
+      if (!word.trim()) throw new TemplateError("search needs a word");
+      const found = searchTemplates(loadTemplates(dir), word);
+      for (const t of found) out(`${t.id.padEnd(44)} ${t.title}`);
+      if (!found.length) err(`no templates match "${word.trim()}"`);
       return 0;
     }
     case "validate": {

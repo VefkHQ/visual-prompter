@@ -6,6 +6,7 @@ export {
   findPlaceholders,
   findTemplate,
   loadTemplates,
+  searchTemplates,
   validateTemplate,
   type Template,
   type TemplateBody,

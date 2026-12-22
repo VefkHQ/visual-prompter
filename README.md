@@ -62,6 +62,7 @@ npm run build
 
 ```bash
 node dist/cli.js list
+node dist/cli.js search mockup   # find templates by id, title, description or tag
 node dist/cli.js show nano-banana-pro/mockup-print
 node dist/cli.js render nano-banana-pro/mockup-print \
   --var brand=Acme --var hex_primary="#2B2BE0" --var surface="pale travertine" \

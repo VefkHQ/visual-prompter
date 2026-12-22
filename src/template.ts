@@ -126,6 +126,15 @@ export function loadTemplates(dir: string = DEFAULT_PROMPTS_DIR): Template[] {
   return templates;
 }
 
+/** Templates whose id, title, description or tags contain `word`, ignoring case. A blank word matches nothing. */
+export function searchTemplates(templates: Template[], word: string): Template[] {
+  const needle = word.trim().toLowerCase();
+  if (!needle) return [];
+  return templates.filter((t) =>
+    [t.id, t.title, t.description, ...(t.tags ?? [])].some((s) => s.toLowerCase().includes(needle)),
+  );
+}
+
 export function findTemplate(templates: Template[], id: string): Template {
   const t = templates.find((x) => x.id === id);
   if (!t) {
