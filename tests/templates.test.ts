@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -142,6 +142,30 @@ describe("cli", () => {
     const r = capture(["render", "nano-banana-pro/edit-one-change", "--var", "element=wall", "--var", "new=plaster", "--json"]);
     const parsed = JSON.parse(r.out);
     expect(parsed.text).toContain("change only the wall to plaster");
+  });
+
+  it("renders variables from a JSON file and lets --var override individual values", () => {
+    const dir = mkdtempSync(join(tmpdir(), "vp-"));
+    try {
+      const file = join(dir, "variables.json");
+      writeFileSync(file, JSON.stringify({ element: "door", new: "oak" }));
+      const args = ["render", "nano-banana-pro/edit-one-change", "--vars", file];
+      const r = capture(args);
+      expect(r.code).toBe(0);
+      expect(r.out).toContain("change only the door to oak");
+      expect(capture([...args, "--var", "new=glass"]).out).toContain("change only the door to glass");
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("show describes the selected template and distinguishes required and optional inputs", () => {
+    const r = capture(["show", "nano-banana-pro/edit-one-change"]);
+    expect(r.code).toBe(0);
+    expect(r.err).toBe("");
+    expect(r.out).toContain("Edit: change one element  [nano-banana-pro/edit-one-change, json]");
+    expect(r.out).toMatch(/element\s+The element to change \(required, e\.g\. background wall\)/);
+    expect(r.out).toMatch(/geometry_error\s+.*\(optional,/);
   });
 
   it("render --out writes the prompt to a file, not stdout", () => {
