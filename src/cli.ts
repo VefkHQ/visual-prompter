@@ -11,7 +11,7 @@ import { DEFAULT_PROMPTS_DIR, TemplateError, checkTemplates, findTemplate, loadT
 const HELP = `visual-prompter — prompts for image and video models from templates
 
 Usage:
-  visual-prompter list [--model <id>]           List templates
+  visual-prompter list [--model <id>] [--tag <name>]  List templates
   visual-prompter search <word>                  Find templates by id, title, description or tag
   visual-prompter models                         List supported models
   visual-prompter show <template-id>             Show a template's variables and settings
@@ -49,6 +49,7 @@ function parseCli(argv: string[]) {
       var: { type: "string", multiple: true },
       vars: { type: "string" },
       model: { type: "string" },
+      tag: { type: "string" },
       dir: { type: "string" },
       flatten: { type: "boolean" },
       json: { type: "boolean" },
@@ -88,8 +89,15 @@ export function run(argv: string[], out: (s: string) => void = console.log, err:
       for (const m of MODELS) out(`${m.id.padEnd(26)} ${m.name} (${m.vendor}, ${m.defaultFormat}) — ${m.notes}`);
       return 0;
     case "list": {
-      const templates = loadTemplates(dir).filter((t) => !values.model || t.model === values.model);
-      for (const t of templates) out(`${t.id.padEnd(44)} ${t.title}`);
+      const tag = values.tag?.trim().toLowerCase();
+      const templates = loadTemplates(dir).filter((t) =>
+        (!values.model || t.model === values.model) &&
+        (tag === undefined || t.tags?.some((name) => name.toLowerCase() === tag)),
+      );
+      for (const t of templates) {
+        const tags = t.tags?.length ? ` [${t.tags.join(", ")}]` : "";
+        out(`${t.id.padEnd(44)} ${t.title}${tags}`);
+      }
       if (!templates.length) err("no templates found");
       return 0;
     }

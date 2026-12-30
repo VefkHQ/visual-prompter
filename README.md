@@ -64,6 +64,7 @@ npm run build
 
 ```bash
 node dist/cli.js list
+node dist/cli.js list --tag mockup --model nano-banana-pro
 node dist/cli.js search mockup   # find templates by id, title, description or tag
 node dist/cli.js show nano-banana-pro/mockup-print
 node dist/cli.js render nano-banana-pro/mockup-print \
@@ -72,6 +73,7 @@ node dist/cli.js render nano-banana-pro/mockup-print \
   --var tagline="Built to last" --var logo_ref="horizontal lockup, transparent PNG"
 ```
 
+- `list` shows tags after each title. `--tag` matches a whole tag, ignoring case. Combine it with `--model` to narrow the list further.
 - In a terminal, `render` asks for required variables you did not pass. In scripts and pipes it still fails with an error.
 - `--vars vars.json` reads variables from a file.
 - `--flatten` prints a JSON template as labeled prose.

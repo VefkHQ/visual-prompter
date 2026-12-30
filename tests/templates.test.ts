@@ -119,6 +119,34 @@ describe("cli", () => {
     expect(r.out).not.toMatch(/nano-banana/);
   });
 
+  it("shows tags and combines an exact tag filter with the model", () => {
+    const dir = mkdtempSync(join(tmpdir(), "vp-"));
+    const add = (model: string, title: string, tags?: string[]) => {
+      mkdirSync(join(dir, model), { recursive: true });
+      const template = {
+        id: `${model}/${title}`, model, title, tags, description: "Test", format: "prose",
+        variables: {}, template: "Sample",
+      };
+      writeFileSync(join(dir, model, `${title}.json`), JSON.stringify(template));
+    };
+    add("grok-imagine", "first", ["Print", "paper"]);
+    add("grok-imagine", "second", ["blueprint"]);
+    add("grok-imagine", "untagged");
+    add("nano-banana-pro", "other", ["print"]);
+
+    const list = ["list", "--dir", dir];
+    expect(capture(list).out).toMatch(/untagged$/m);
+    const matches = capture([...list, "--tag", "PRINT"]);
+    expect(matches.out.split("\n")).toHaveLength(2);
+    expect(matches.out).toContain("first [Print, paper]");
+    expect(matches.out).toContain("other [print]");
+    const filtered = capture([...list, "--model", "grok-imagine", "--tag", "print"]);
+    expect(filtered.out.split("\n")).toHaveLength(1);
+    expect(filtered.out).toContain("grok-imagine/first");
+    expect(capture([...list, "--tag", "missing"])).toEqual({ code: 0, out: "", err: "no templates found" });
+    expect(capture(["--help"]).out).toContain("--tag <name>");
+  });
+
   it("search lists matching templates", () => {
     const r = capture(["search", "MOCKUP"]);
     expect(r.code).toBe(0);
