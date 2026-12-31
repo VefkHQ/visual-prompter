@@ -138,10 +138,51 @@ describe("cli", () => {
     expect(capture([]).out).toMatch(/search <word>/);
   });
 
+  it("show prints the template's title, description and variables", () => {
+    const r = capture(["show", "nano-banana-pro/edit-one-change"]);
+    expect(r.code).toBe(0);
+    expect(r.err).toBe("");
+    expect(r.out).toBe(
+      [
+        "Edit: change one element  [nano-banana-pro/edit-one-change, json]",
+        "Iteration helper. Changes exactly one element of an existing image and keeps the rest. Pair with the drift fix for logo geometry.",
+        "",
+        "Variables:",
+        "  element              The element to change (required, e.g. background wall)",
+        "  new                  What it becomes (required, e.g. warm off-white plaster)",
+        "  geometry_error       Observed mismatch to correct (optional) (optional, e.g. the logo's counter is closed)",
+      ].join("\n"),
+    );
+  });
+
+  it("show lists UI settings when the template has them", () => {
+    const r = capture(["show", "grok-imagine/mood-product"]);
+    expect(r.code).toBe(0);
+    expect(r.out).toContain("Set in the tool's UI (not part of the prompt):");
+    expect(r.out).toContain("  aspect_ratio: 4:5");
+  });
+
   it("renders with --var and --json", () => {
     const r = capture(["render", "nano-banana-pro/edit-one-change", "--var", "element=wall", "--var", "new=plaster", "--json"]);
     const parsed = JSON.parse(r.out);
     expect(parsed.text).toContain("change only the wall to plaster");
+  });
+
+  it("render --vars reads variables from a JSON file", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "vp-")), "vars.json");
+    writeFileSync(file, JSON.stringify({ element: "wall", new: "plaster" }));
+    const r = capture(["render", "nano-banana-pro/edit-one-change", "--vars", file, "--json"]);
+    expect(r.code).toBe(0);
+    expect(r.err).toBe("");
+    expect(JSON.parse(r.out).text).toContain("change only the wall to plaster");
+  });
+
+  it("render --var overrides values from --vars", () => {
+    const file = join(mkdtempSync(join(tmpdir(), "vp-")), "vars.json");
+    writeFileSync(file, JSON.stringify({ element: "wall", new: "plaster" }));
+    const r = capture(["render", "nano-banana-pro/edit-one-change", "--vars", file, "--var", "new=cream", "--json"]);
+    expect(r.code).toBe(0);
+    expect(JSON.parse(r.out).text).toContain("change only the wall to cream");
   });
 
   it("render --out writes the prompt to a file, not stdout", () => {
